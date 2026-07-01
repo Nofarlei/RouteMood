@@ -1,0 +1,145 @@
+﻿<!DOCTYPE html>
+<html dir="rtl" lang="he">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RouteMood | פרופיל משתמש</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <main class="page-shell">
+            <header class="topbar">
+      <a href="index.html" class="brand">
+        <div class="brand-logo-container">
+          <img class="brand-logo" src="logo.png" alt="RouteMood logo" />
+        </div>
+      </a>
+      <nav class="nav-links">
+        <a href="questionnaire.html">שאלון AI</a>
+        <a href="trips.html">הטיולים שלי</a>
+        <a href="maps.html">מפות</a>
+        <a href="budget.html">תקציב</a>
+        <a href="weather.html">מזג אוויר</a>
+        <a href="profile.html">פרופיל</a>
+      </nav>
+      <div class="nav-auth">
+        <a href="login.html" id="nav-login">התחבר</a>
+        <a href="register.html" id="nav-register" class="btn-register">הרשם</a>
+        <a href="#" id="nav-logout" class="nav-logout-link" style="display:none">התנתק</a>
+      </div>
+    </header>
+
+    <section class="section">
+      <div class="section-header">
+        <h2>פרופיל מטייל</h2>
+        <a href="home.html">חזרה לדף הבית</a>
+      </div>
+
+      <div class="app-shell">
+        <div class="app-main">
+          <article class="feature-card">
+            <div class="section-card">
+              <h3>עליך</h3>
+              <p class="assistant-copy">שרית, אוהבת טיולי תרבות, אוכל וחופים. אוהבת לנסוע עם קצב רגוע ותמיד לגלות מסעדה חדשה.</p>
+              <div class="metric-row">
+                <span class="metric-badge">יעדים מועדפים: יוון, טוקיו, איטליה</span>
+                <span class="metric-badge">תקציב חודש: 3,000€</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="feature-card">
+            <h3>טיולים שמורים</h3>
+            <div class="card-grid">
+              <article class="trip-card">
+                <img src="https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=800&q=80" alt="טיול פריז" />
+                <div class="trip-body">
+                  <h4>פריז תרבות ואוכל</h4>
+                  <small>26-31 באוגוסט • תקציב 3,100€</small>
+                </div>
+              </article>
+              <article class="trip-card">
+                <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=80" alt="טיול תאילנד" />
+                <div class="trip-body">
+                  <h4>חופים בתאילנד</h4>
+                  <small>10 ימים • המלצות חוסך</small>
+                </div>
+              </article>
+            </div>
+          </article>
+        </div>
+
+        <aside class="aside-panel">
+          <article class="panel-card">
+            <h3>העדפות נוספות</h3>
+            <ul>
+              <li>חופשה נעימה</li>
+              <li>מסלולי טבע קלים</li>
+              <li>מסעדות מיוחדות</li>
+            </ul>
+          </article>
+          <article class="panel-card">
+            <h3>חשבון מחובר</h3>
+            <div class="metric-row">
+              <span class="metric-badge">Google Maps</span>
+              <span class="metric-badge">Google Calendar</span>
+            </div>
+          </article>
+          <article class="panel-card">
+            <h3>בלוגרים עקובים</h3>
+            <p class="preview-copy">נועה מטיילת, אריאל בדרכים והדר הרפתקנית.</p>
+          </article>
+        </aside>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+    <div class="site-footer__grid">
+      <div class="site-footer__brand">
+        <strong>RouteMood</strong>
+        <p>פלטפורמה ישראלית לתכנון טיולים חכם בעזרת AI — מסלול יומי, מפות, תקציב ומזג אוויר, הכול בעברית.</p>
+      </div>
+      <div class="site-footer__col">
+        <h4>ניווט</h4>
+        <a href="home.html">יעדים מומלצים</a>
+        <a href="questionnaire.html">שאלון AI</a>
+        <a href="trips.html">הטיולים שלי</a>
+        <a href="profile.html">פרופיל</a>
+      </div>
+      <div class="site-footer__col">
+        <h4>כלים</h4>
+        <a href="itinerary.html">מסלול יומי</a>
+        <a href="maps.html">מפה ומקומות</a>
+        <a href="budget.html">תקציב</a>
+        <a href="weather.html">מזג אוויר</a>
+        <a href="lists.html">רשימות</a>
+      </div>
+      <div class="site-footer__col">
+        <h4>צרו קשר</h4>
+        <a href="mailto:hello@routemood.co.il">hello@routemood.co.il</a>
+        <a href="tel:+972501234567">050-123-4567</a>
+        <span>ת.ד 42, תל אביב</span>
+        <span class="site-footer__social">
+          <a href="#">Instagram</a>
+          <a href="#">Facebook</a>
+          <a href="#">TikTok</a>
+        </span>
+      </div>
+    </div>
+    <div class="site-footer__bottom">
+      <span>&copy; 2026 RouteMood. כל הזכויות שמורות.</span>
+      <span><a href="#">תנאי שימוש</a> &middot; <a href="#">מדיניות פרטיות</a></span>
+    </div>
+  </footer>
+  </main>
+  <script src="assets/auth.js"></script>
+</body>
+</html>
+
+
+
+
+

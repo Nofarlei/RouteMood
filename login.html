@@ -1,0 +1,141 @@
+﻿<!DOCTYPE html>
+<html dir="rtl" lang="he">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RouteMood | התחברות</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <main class="page-shell auth-shell">
+    <header class="topbar">
+      <a href="index.html" class="brand">
+        <div class="brand-logo-container">
+          <img class="brand-logo" src="logo.png" alt="RouteMood logo" />
+        </div>
+      </a>
+      <nav class="nav-links">
+        <a href="questionnaire.html">שאלון AI</a>
+        <a href="trips.html">הטיולים שלי</a>
+        <a href="maps.html">מפות</a>
+        <a href="budget.html">תקציב</a>
+        <a href="weather.html">מזג אוויר</a>
+        <a href="profile.html">פרופיל</a>
+      </nav>
+      <div class="nav-auth">
+        <a href="login.html" id="nav-login">התחבר</a>
+        <a href="register.html" id="nav-register" class="btn-register">הרשם</a>
+        <a href="#" id="nav-logout" class="nav-logout-link" style="display:none">התנתק</a>
+      </div>
+    </header>
+
+    <div class="auth-page-wrap">
+
+      <!-- Visual panel -->
+      <div class="auth-visual">
+        <img
+          src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=1200&q=80"
+          alt="יפן" />
+        <div class="auth-visual__overlay">
+          <span class="auth-visual__logo">RouteMood</span>
+          <h2>הטיול הבא שלך<br>מתחיל כאן</h2>
+          <p>התחברו כדי לגשת למסלולים, למפות, לתקציב ולעוזר ה-AI שלכם — הכול מסונכרן ובעברית.</p>
+        </div>
+      </div>
+
+      <!-- Form panel -->
+      <div class="auth-form-side">
+        <div class="auth-box">
+          <h2>התחברו ל-RouteMood</h2>
+          <p class="auth-box__sub">הזינו את פרטי החשבון שלכם כדי להמשיך.</p>
+
+          <div class="auth-field">
+            <label for="login-email">אימייל</label>
+            <input id="login-email" type="email" placeholder="example@mail.com" autocomplete="email" />
+          </div>
+
+          <div class="auth-field">
+            <label for="login-password">סיסמה</label>
+            <input id="login-password" type="password" placeholder="••••••••" autocomplete="current-password" />
+            <a href="#" class="auth-forgot">שכחתם סיסמה?</a>
+          </div>
+
+          <button id="login-submit" class="auth-btn-main">התחברות</button>
+
+          <div class="auth-divider">או</div>
+
+          <button class="auth-btn-google" onclick="handleGoogleLogin()">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="20" height="20">
+              <path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/>
+              <path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/>
+              <path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/>
+              <path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.18 1.48-4.97 2.31-8.16 2.31-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/>
+            </svg>
+            התחברות עם Google
+          </button>
+
+          <p class="auth-switch">אין לכם חשבון? <a href="register.html">הרשמו עכשיו</a></p>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <script src="assets/auth.js"></script>
+  <script>
+    document.getElementById('login-submit').addEventListener('click', function(e) {
+      e.preventDefault();
+      var email = document.getElementById('login-email').value.trim();
+      if (!email) return;
+      window.RouteMoodAuth.setUser({ email: email });
+      window.location.href = 'trips.html';
+    });
+
+    function handleGoogleLogin() {
+      window.RouteMoodAuth.setUser({ email: 'google-user@gmail.com', firstName: 'משתמש Google' });
+      window.location.href = 'trips.html';
+    }
+  </script>
+<footer class="site-footer">
+    <div class="site-footer__grid">
+      <div class="site-footer__brand">
+        <strong>RouteMood</strong>
+        <p>פלטפורמה ישראלית לתכנון טיולים חכם בעזרת AI — מסלול יומי, מפות, תקציב ומזג אוויר, הכול בעברית.</p>
+      </div>
+      <div class="site-footer__col">
+        <h4>ניווט</h4>
+        <a href="home.html">יעדים מומלצים</a>
+        <a href="questionnaire.html">שאלון AI</a>
+        <a href="trips.html">הטיולים שלי</a>
+        <a href="profile.html">פרופיל</a>
+      </div>
+      <div class="site-footer__col">
+        <h4>כלים</h4>
+        <a href="itinerary.html">מסלול יומי</a>
+        <a href="maps.html">מפה ומקומות</a>
+        <a href="budget.html">תקציב</a>
+        <a href="weather.html">מזג אוויר</a>
+        <a href="lists.html">רשימות</a>
+      </div>
+      <div class="site-footer__col">
+        <h4>צרו קשר</h4>
+        <a href="mailto:hello@routemood.co.il">hello@routemood.co.il</a>
+        <a href="tel:+972501234567">050-123-4567</a>
+        <span>ת.ד 42, תל אביב</span>
+        <span class="site-footer__social">
+          <a href="#">Instagram</a>
+          <a href="#">Facebook</a>
+          <a href="#">TikTok</a>
+        </span>
+      </div>
+    </div>
+    <div class="site-footer__bottom">
+      <span>&copy; 2026 RouteMood. כל הזכויות שמורות.</span>
+      <span><a href="#">תנאי שימוש</a> &middot; <a href="#">מדיניות פרטיות</a></span>
+    </div>
+  </footer>
+</body>
+</html>

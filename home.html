@@ -1,0 +1,338 @@
+﻿<!DOCTYPE html>
+<html dir="rtl" lang="he">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RouteMood | דף הבית</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <main class="page-shell">
+            <header class="topbar">
+      <a href="index.html" class="brand">
+        <div class="brand-logo-container">
+          <img class="brand-logo" src="logo.png" alt="RouteMood logo" />
+        </div>
+      </a>
+      <nav class="nav-links">
+        <a href="questionnaire.html">שאלון AI</a>
+        <a href="trips.html">הטיולים שלי</a>
+        <a href="maps.html">מפות</a>
+        <a href="budget.html">תקציב</a>
+        <a href="weather.html">מזג אוויר</a>
+        <a href="profile.html">פרופיל</a>
+      </nav>
+      <div class="nav-auth">
+        <a href="login.html" id="nav-login">התחבר</a>
+        <a href="register.html" id="nav-register" class="btn-register">הרשם</a>
+        <a href="#" id="nav-logout" class="nav-logout-link" style="display:none">התנתק</a>
+      </div>
+    </header>
+
+    <section class="section">
+      <div class="section-header">
+        <div>
+          <h2>יעדים מרתקים להתחיל איתם</h2>
+          <p class="page-intro">בחרו חופשה מוכנה, קבלו השרה מיעדים מובילים וגלו איך RouteMood הופך תכנון לטיול מושלם.</p>
+        </div>
+      </div>
+
+      <form class="search-card" style="margin-bottom:24px;" onsubmit="return false;">
+        <div class="search-title">פרטי הטיול</div>
+        <div class="field-group">
+          <label class="field-label" for="destination-input">יעד פתוח</label>
+          <div class="dest-input-wrap">
+            <input id="destination-input" list="destinations-list" placeholder="הקלידו יעד או בחרו מהרשימה" autocomplete="off" />
+            <datalist id="destinations-list">
+              <option value="פריז"></option>
+              <option value="רומא"></option>
+              <option value="ברצלונה"></option>
+              <option value="לונדון"></option>
+              <option value="ניו יורק"></option>
+              <option value="טוקיו"></option>
+              <option value="קייפטאון"></option>
+              <option value="בנגקוק"></option>
+              <option value="לימה"></option>
+              <option value="איסטנבול"></option>
+              <option value="מדריד"></option>
+              <option value="טורונטו"></option>
+              <option value="סידני"></option>
+              <option value="פראג"></option>
+              <option value="דובאי"></option>
+              <option value="ויאטנאם"></option>
+              <option value="פיליפינים"></option>
+              <option value="יוון"></option>
+              <option value="הולנד"></option>
+              <option value="שוייץ"></option>
+            </datalist>
+            <div id="selected-destinations" class="selected-dest"></div>
+          </div>
+        </div>
+        <div class="field-group dates-section">
+          <label class="field-label">תאריכים</label>
+          <div class="date-mode">
+            <label><input type="radio" name="dateMode" value="fixed" checked /> תאריכים קבועים</label>
+            <label><input type="radio" name="dateMode" value="around" /> בחירה סביב חודש</label>
+          </div>
+          <div class="date-fields" id="fixed-dates">
+            <input id="depart-date" type="date" />
+            <input id="return-date" type="date" />
+          </div>
+          <div class="month-field" id="month-field" style="display:none;">
+            <label class="field-label">חודש משוער</label>
+            <input id="flex-month" type="month" />
+          </div>
+          <div class="length-row">
+            <label class="field-label">אורך הטיול (ימים)</label>
+            <div class="length-controls">
+              <input id="trip-length" type="number" min="1" placeholder="הקלידו מספר ימים או השאירו לריק" />
+              <label class="checkbox-inline"><input type="checkbox" id="auto-length" checked /> חשב אוטומטית</label>
+            </div>
+          </div>
+        </div>
+        <div class="field-group trip-details">
+          <label class="field-label">סגנון טיול (בחירה מרובה)</label>
+          <div class="checkbox-list" id="style-list">
+            <label><input type="checkbox" value="food" /> אוכל</label>
+            <label><input type="checkbox" value="nature" /> טבע</label>
+            <label><input type="checkbox" value="culture" /> תרבות</label>
+            <label><input type="checkbox" value="beach" /> חופים</label>
+            <label><input type="checkbox" value="family" /> משפחות</label>
+          </div>
+          <input id="style-custom" placeholder="הוסיפו סגנון ולחצו Enter" />
+        </div>
+        <div class="field-group">
+          <label class="field-label">העדפות לינה</label>
+          <div class="checkbox-list">
+            <label><input type="checkbox" value="hotel" /> מלון</label>
+            <label><input type="checkbox" value="bnb" /> אירוח מקומי</label>
+            <label><input type="checkbox" value="hostel" /> אכסניה</label>
+            <label><input type="checkbox" value="apartment" /> דירה/וילה</label>
+            <label><input type="checkbox" value="camping" /> קמפינג</label>
+          </div>
+        </div>
+        <div class="field-group">
+          <label class="field-label">הרכב/חבורה</label>
+          <div class="checkbox-list">
+            <label><input type="checkbox" value="family" /> משפחה</label>
+            <label><input type="checkbox" value="couple" /> זוג</label>
+            <label><input type="checkbox" value="friends" /> חברים</label>
+            <label><input type="checkbox" value="solo" /> לבד</label>
+          </div>
+        </div>
+        <div class="field-group">
+          <label class="field-label">סוג טיול</label>
+          <div class="date-type">
+            <label><input type="radio" name="tripType" value="round" checked /> חזור-הלוך</label>
+            <label><input type="radio" name="tripType" value="oneway" /> הלוך בלבד</label>
+          </div>
+        </div>
+        <a class="button" href="dashboard.html">בנו לי מסלול מותאם אישית</a>
+      </form>
+
+      <div class="card-grid destination-grid">
+        <article class="destination-card">
+          <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=900&q=80" alt="טוקיו" />
+          <div class="destination-info">
+            <h3>טוקיו</h3>
+            <p>עיר אורבנית סופר מודרנית, אוכל רחוב, תרבות ואטרקציות לכל טעם.</p>
+            <div class="destination-meta"><span>אביב הכי טוב</span><span>תקציב: בינוני</span></div>
+            <div class="destination-tags"><span class="tag">תרבות</span><span class="tag">אוכל</span><span class="tag">עיר</span></div>
+          </div>
+        </article>
+        <article class="destination-card">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=80" alt="פוקט" />
+          <div class="destination-info">
+            <h3>פוקט</h3>
+            <p>חופים טרופיים, סגנון חיים רגוע וחופים זוהרים עם לילה תוסס.</p>
+            <div class="destination-meta"><span>חורף הכי טוב</span><span>תקציב: נמוך יחסית</span></div>
+            <div class="destination-tags"><span class="tag">חופים</span><span class="tag">חיי לילה</span><span class="tag">נופש</span></div>
+          </div>
+        </article>
+        <article class="destination-card">
+          <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=900&q=80" alt="רומא" />
+          <div class="destination-info">
+            <h3>רומא</h3>
+            <p>ערים היסטוריות, אוכל איטלקי מפנק, וסגנון טיול שמשלב תרבות עם אוכל טוב.</p>
+            <div class="destination-meta"><span>סתיו הכי טוב</span><span>תקציב: בינוני</span></div>
+            <div class="destination-tags"><span class="tag">תרבות</span><span class="tag">אוכל</span><span class="tag">זוג</span></div>
+          </div>
+        </article>
+        <article class="destination-card">
+          <img src="https://images.unsplash.com/photo-1526772662000-3f88f10405ff?auto=format&fit=crop&w=900&q=80" alt="איסלנד" />
+          <div class="destination-info">
+            <h3>איסלנד</h3>
+            <p>נופים מרתקים, טבע פראי, מפלים ושבילי הליכה מאתגרים.</p>
+            <div class="destination-meta"><span>קיץ הכי טוב</span><span>תקציב: גבוה</span></div>
+            <div class="destination-tags"><span class="tag">טבע</span><span class="tag">הרפתקאות</span><span class="tag">צילום</span></div>
+          </div>
+        </article>
+        <article class="destination-card">
+          <img src="https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=900&q=80" alt="פריז" />
+          <div class="destination-info">
+            <h3>פריז</h3>
+            <p>עיר רומנטית, מוזיאונים גדולים, מסעדות שף וחיי רחוב אלגנטיים.</p>
+            <div class="destination-meta"><span>אביב הכי טוב</span><span>תקציב: גבוה</span></div>
+            <div class="destination-tags"><span class="tag">תרבות</span><span class="tag">אוכל</span><span class="tag">זוגות</span></div>
+          </div>
+        </article>
+        <article class="destination-card">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=900&q=80" alt="מרקש" />
+          <div class="destination-info">
+            <h3>מרקש</h3>
+            <p>שוקי צבעוניים, חוויות תרבות עשירות, וחוויית טיול קסומה בעיר המדבר.</p>
+            <div class="destination-meta"><span>סתיו/חורף</span><span>תקציב: בינוני</span></div>
+            <div class="destination-tags"><span class="tag">תרבות</span><span class="tag">קניות</span><span class="tag">חוויות</span></div>
+          </div>
+        </article>
+      </div>
+
+      <section class="section about-section">
+        <div class="feature-card">
+          <h3>למה RouteMood?</h3>
+          <p class="assistant-copy">RouteMood מלווה אותך משלבי ההשראה הראשוניים ועד ליום האחרון של הטיול. כאן תמצאי יעדים מובילים, תכנון AI, מפות חכמות ותקציב מסודר—all יחד בדף אחד.</p>
+        </div>
+      </section>
+
+    <footer class="site-footer">
+    <div class="site-footer__grid">
+      <div class="site-footer__brand">
+        <strong>RouteMood</strong>
+        <p>פלטפורמה ישראלית לתכנון טיולים חכם בעזרת AI — מסלול יומי, מפות, תקציב ומזג אוויר, הכול בעברית.</p>
+      </div>
+      <div class="site-footer__col">
+        <h4>ניווט</h4>
+        <a href="home.html">יעדים מומלצים</a>
+        <a href="questionnaire.html">שאלון AI</a>
+        <a href="trips.html">הטיולים שלי</a>
+        <a href="profile.html">פרופיל</a>
+      </div>
+      <div class="site-footer__col">
+        <h4>כלים</h4>
+        <a href="itinerary.html">מסלול יומי</a>
+        <a href="maps.html">מפה ומקומות</a>
+        <a href="budget.html">תקציב</a>
+        <a href="weather.html">מזג אוויר</a>
+        <a href="lists.html">רשימות</a>
+      </div>
+      <div class="site-footer__col">
+        <h4>צרו קשר</h4>
+        <a href="mailto:hello@routemood.co.il">hello@routemood.co.il</a>
+        <a href="tel:+972501234567">050-123-4567</a>
+        <span>ת.ד 42, תל אביב</span>
+        <span class="site-footer__social">
+          <a href="#">Instagram</a>
+          <a href="#">Facebook</a>
+          <a href="#">TikTok</a>
+        </span>
+      </div>
+    </div>
+    <div class="site-footer__bottom">
+      <span>&copy; 2026 RouteMood. כל הזכויות שמורות.</span>
+      <span><a href="#">תנאי שימוש</a> &middot; <a href="#">מדיניות פרטיות</a></span>
+    </div>
+  </footer>
+  </main>
+  <a class="chat-fab" href="questionnaire.html" title="עוזר AI" aria-label="עוזר AI"><span>AI</span></a>
+  <script>
+    (function(){
+      const destinationInput = document.getElementById('destination-input');
+      const selectedDest = document.getElementById('selected-destinations');
+      const fixedDates = document.getElementById('fixed-dates');
+      const monthField = document.getElementById('month-field');
+      const dateModeRadios = document.querySelectorAll('input[name="dateMode"]');
+      const depart = document.getElementById('depart-date');
+      const ret = document.getElementById('return-date');
+      const autoLength = document.getElementById('auto-length');
+      const tripLength = document.getElementById('trip-length');
+      const styleCustom = document.getElementById('style-custom');
+      const styleList = document.getElementById('style-list');
+      const tripRadios = document.querySelectorAll('input[name="tripType"]');
+
+      function toggleDateMode(){
+        const fixed = document.querySelector('input[name="dateMode"]:checked').value === 'fixed';
+        fixedDates.style.display = fixed ? '' : 'none';
+        monthField.style.display = fixed ? 'none' : '';
+      }
+
+      function calcLength(){
+        if(!autoLength.checked) return;
+        if(depart.value && ret.value){
+          const d1 = new Date(depart.value);
+          const d2 = new Date(ret.value);
+          const diff = Math.round((d2 - d1) / (1000*60*60*24));
+          if(diff > 0) tripLength.value = diff;
+        }
+      }
+
+      function updateReturnVisibility(){
+        const isOneWay = document.querySelector('input[name="tripType"]:checked').value === 'oneway';
+        if(isOneWay){
+          ret.style.display = 'none';
+          ret.value = '';
+        } else {
+          ret.style.display = '';
+        }
+      }
+
+      function createTag(value){
+        const normalized = value.trim();
+        if(!normalized) return;
+        const exists = Array.from(selectedDest.querySelectorAll('.tag')).some(tag => tag.dataset.value === normalized);
+        if(exists) return;
+        const tag = document.createElement('span');
+        tag.className = 'tag';
+        tag.dataset.value = normalized;
+        tag.textContent = normalized;
+        const removeBtn = document.createElement('button');
+        removeBtn.type = 'button';
+        removeBtn.textContent = '×';
+        removeBtn.addEventListener('click', () => selectedDest.removeChild(tag));
+        tag.appendChild(removeBtn);
+        selectedDest.appendChild(tag);
+      }
+
+      destinationInput.addEventListener('keydown', function(e){
+        if(e.key === 'Enter'){
+          e.preventDefault();
+          createTag(this.value);
+          this.value = '';
+        }
+      });
+
+      destinationInput.addEventListener('blur', function(){
+        createTag(this.value);
+        this.value = '';
+      });
+
+      dateModeRadios.forEach(r => r.addEventListener('change', toggleDateMode));
+      [depart, ret].forEach(el => el.addEventListener('change', calcLength));
+      tripRadios.forEach(r => r.addEventListener('change', updateReturnVisibility));
+      styleCustom && styleCustom.addEventListener('keydown', function(e){
+        if(e.key === 'Enter' && this.value.trim()){
+          const lbl = document.createElement('label');
+          const chk = document.createElement('input');
+          chk.type = 'checkbox'; chk.value = this.value.trim(); chk.checked = true;
+          lbl.appendChild(chk);
+          lbl.append(' ' + this.value.trim());
+          styleList.appendChild(lbl);
+          this.value = '';
+          e.preventDefault();
+        }
+      });
+
+      toggleDateMode();
+      updateReturnVisibility();
+    })();
+  </script>
+  <script src="assets/auth.js"></script>
+</body>
+</html>
+
+
+
+
+

@@ -1,0 +1,131 @@
+﻿<!DOCTYPE html>
+<html dir="rtl" lang="he">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RouteMood | מפות ושמורות</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <main class="page-shell">
+            <header class="topbar">
+      <a href="index.html" class="brand">
+        <div class="brand-logo-container">
+          <img class="brand-logo" src="logo.png" alt="RouteMood logo" />
+        </div>
+      </a>
+      <nav class="nav-links">
+        <a href="questionnaire.html">שאלון AI</a>
+        <a href="trips.html">הטיולים שלי</a>
+        <a href="maps.html">מפות</a>
+        <a href="budget.html">תקציב</a>
+        <a href="weather.html">מזג אוויר</a>
+        <a href="profile.html">פרופיל</a>
+      </nav>
+      <div class="nav-auth">
+        <a href="login.html" id="nav-login">התחבר</a>
+        <a href="register.html" id="nav-register" class="btn-register">הרשם</a>
+        <a href="#" id="nav-logout" class="nav-logout-link" style="display:none">התנתק</a>
+      </div>
+    </header>
+
+    <section class="section">
+      <div class="section-header">
+        <h2>מפות ושמירות</h2>
+        <a href="dashboard.html">חזרה ללוח הבקרה</a>
+      </div>
+      <article class="map-preview">
+        <div class="map-overlay">
+          <div class="map-chip">מפה אינטראקטיבית</div>
+          <div class="map-chip">38 מקומות שמורים</div>
+        </div>
+      </article>
+      <div class="app-shell">
+        <div class="app-main">
+          <article class="feature-card">
+            <h3>צד שמור</h3>
+            <p class="assistant-copy">מקומות שחיברתם מקישורים, סרטונים ואינסטגרם נשמרים כאן לפעילות מהירה בתכנון.</p>
+          </article>
+          <article class="feature-card">
+            <h3>הוספת מקום מהירה</h3>
+            <p class="assistant-copy">הדביקו קישור או העלו צילום—ה-AI מזהה את המקום ומציע קטגוריה.</p>
+          </article>
+        </div>
+        <aside class="aside-panel">
+          <article class="panel-card">
+            <h3>מסנני מקומות</h3>
+            <div class="filter-list">
+              <label class="filter-item"><input type="checkbox" checked /> אוכל</label>
+              <label class="filter-item"><input type="checkbox" checked /> טבע</label>
+              <label class="filter-item"><input type="checkbox" checked /> חופים</label>
+              <label class="filter-item"><input type="checkbox" /> תרבות</label>
+              <label class="filter-item"><input type="checkbox" /> קניות</label>
+              <label class="filter-item"><input type="checkbox" /> לינה</label>
+              <label class="filter-item"><input type="checkbox" /> חיי לילה</label>
+              <label class="filter-item"><input type="checkbox" /> בלוגרים</label>
+              <label class="filter-item"><input type="checkbox" /> סרטונים</label>
+            </div>
+          </article>
+          <article class="place-card">
+            <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=800&q=80" alt="בית קפה" />
+            <div class="place-body">
+              <h4>בית קפה בוטיק</h4>
+              <small>קטגוריה: אוכל • מקור: אינסטגרם</small>
+              <p>עלות משוערת 30€, פתוח 08:00-22:00.</p>
+              <button class="button-secondary">הוסף למסלול</button>
+            </div>
+          </article>
+        </aside>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+    <div class="site-footer__grid">
+      <div class="site-footer__brand">
+        <strong>RouteMood</strong>
+        <p>פלטפורמה ישראלית לתכנון טיולים חכם בעזרת AI — מסלול יומי, מפות, תקציב ומזג אוויר, הכול בעברית.</p>
+      </div>
+      <div class="site-footer__col">
+        <h4>ניווט</h4>
+        <a href="home.html">יעדים מומלצים</a>
+        <a href="questionnaire.html">שאלון AI</a>
+        <a href="trips.html">הטיולים שלי</a>
+        <a href="profile.html">פרופיל</a>
+      </div>
+      <div class="site-footer__col">
+        <h4>כלים</h4>
+        <a href="itinerary.html">מסלול יומי</a>
+        <a href="maps.html">מפה ומקומות</a>
+        <a href="budget.html">תקציב</a>
+        <a href="weather.html">מזג אוויר</a>
+        <a href="lists.html">רשימות</a>
+      </div>
+      <div class="site-footer__col">
+        <h4>צרו קשר</h4>
+        <a href="mailto:hello@routemood.co.il">hello@routemood.co.il</a>
+        <a href="tel:+972501234567">050-123-4567</a>
+        <span>ת.ד 42, תל אביב</span>
+        <span class="site-footer__social">
+          <a href="#">Instagram</a>
+          <a href="#">Facebook</a>
+          <a href="#">TikTok</a>
+        </span>
+      </div>
+    </div>
+    <div class="site-footer__bottom">
+      <span>&copy; 2026 RouteMood. כל הזכויות שמורות.</span>
+      <span><a href="#">תנאי שימוש</a> &middot; <a href="#">מדיניות פרטיות</a></span>
+    </div>
+  </footer>
+  </main>
+  <script src="assets/auth.js"></script>
+</body>
+</html>
+
+
+
+
+

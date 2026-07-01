@@ -1,0 +1,523 @@
+﻿<!DOCTYPE html>
+<html dir="rtl" lang="he">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RouteMood | שאלון AI לתכנון טיול</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <main class="page-shell">
+    <header class="topbar">
+      <a href="index.html" class="brand">
+        <div class="brand-logo-container">
+          <img class="brand-logo" src="logo.png" alt="RouteMood logo" />
+        </div>
+      </a>
+      <nav class="nav-links">
+        <a href="questionnaire.html">שאלון AI</a>
+        <a href="trips.html">הטיולים שלי</a>
+        <a href="maps.html">מפות</a>
+        <a href="budget.html">תקציב</a>
+        <a href="weather.html">מזג אוויר</a>
+        <a href="profile.html">פרופיל</a>
+      </nav>
+      <div class="nav-auth">
+        <a href="login.html" id="nav-login">התחבר</a>
+        <a href="register.html" id="nav-register" class="btn-register">הרשם</a>
+        <a href="#" id="nav-logout" class="nav-logout-link" style="display:none">התנתק</a>
+      </div>
+    </header>
+
+    <section class="section">
+      <div class="section-header">
+        <div>
+          <h2>בואו נבין איזה טיול מתאים לכם באמת</h2>
+          <p class="page-intro">מלאו את השאלון כדי שה‑AI יוכל לבנות מסלול מותאם אישית לפי הסגנון, התקציב והחלומות שלכם.</p>
+        </div>
+      </div>
+
+      <form class="q-form feature-card" id="questionnaire-form" onsubmit="return false;">
+
+        <!-- 1. יעד -->
+        <div class="q-section">
+          <h3>לאן נוסעים?</h3>
+          <div class="q-field">
+            <label class="q-label" for="dest-select">יעד</label>
+            <select id="dest-select" class="q-select">
+              <option value="">בחרו יעד...</option>
+              <optgroup label="אסיה">
+                <option>יפן — טוקיו</option>
+                <option>יפן — קיוטו</option>
+                <option>יפן — אוסקה</option>
+                <option>תאילנד — בנגקוק</option>
+                <option>תאילנד — פוקט</option>
+                <option>תאילנד — קוסמוי</option>
+                <option>תאילנד — צ'יאנג מאי</option>
+                <option>תאילנד — קראבי</option>
+                <option>בלי — אינדונזיה</option>
+                <option>לומבוק — אינדונזיה</option>
+                <option>ויאטנם — האנוי</option>
+                <option>ויאטנם — הו צ'י מין</option>
+                <option>ויאטנם — הוי אן</option>
+                <option>קמבודיה — אנגקור ואט</option>
+                <option>הודו — גואה</option>
+                <option>הודו — מומבאי</option>
+                <option>הודו — דלהי</option>
+                <option>הודו — ג'ייפור</option>
+                <option>סינגפור</option>
+                <option>מלזיה — קואלה לומפור</option>
+                <option>פיליפינים — פלאוואן</option>
+                <option>פיליפינים — בוהול</option>
+                <option>קוריאה הדרומית — סיאול</option>
+                <option>הונג קונג</option>
+                <option>טאיוואן — טאיפיי</option>
+                <option>מלדיביים</option>
+                <option>סרי לנקה</option>
+                <option>נפאל — קטמנדו</option>
+                <option>לאוס — לואנג פראבאנג</option>
+                <option>מיאנמר — ינגון</option>
+                <option>מונגוליה — אולאן באטור</option>
+              </optgroup>
+              <optgroup label="אירופה">
+                <option>צרפת — פריז</option>
+                <option>צרפת — ניס</option>
+                <option>ספרד — ברצלונה</option>
+                <option>ספרד — מדריד</option>
+                <option>ספרד — סביליה</option>
+                <option>ספרד — מיורקה</option>
+                <option>איטליה — רומא</option>
+                <option>איטליה — מילאנו</option>
+                <option>איטליה — פירנצה</option>
+                <option>איטליה — ונציה</option>
+                <option>איטליה — אמלפי</option>
+                <option>יוון — אתונה</option>
+                <option>יוון — סנטוריני</option>
+                <option>יוון — מיקונוס</option>
+                <option>יוון — קרטה</option>
+                <option>יוון — רודוס</option>
+                <option>פורטוגל — ליסבון</option>
+                <option>פורטוגל — פורטו</option>
+                <option>הולנד — אמסטרדם</option>
+                <option>בלגיה — ברוז'</option>
+                <option>גרמניה — ברלין</option>
+                <option>גרמניה — מינכן</option>
+                <option>אוסטריה — וינה</option>
+                <option>שוויץ — ציריך</option>
+                <option>שוויץ — אינטרלקן</option>
+                <option>צ'כיה — פראג</option>
+                <option>הונגריה — בודפשט</option>
+                <option>פולין — קרקוב</option>
+                <option>סלובניה — לובלי'אנה</option>
+                <option>קרואטיה — דוברובניק</option>
+                <option>קרואטיה — ספליט</option>
+                <option>מונטנגרו — קוטור</option>
+                <option>טורקיה — איסטנבול</option>
+                <option>טורקיה — קפדוקיה</option>
+                <option>טורקיה — אנטליה</option>
+                <option>איסלנד — רייקיאוויק</option>
+                <option>נורוגיה — אוסלו</option>
+                <option>שוודיה — סטוקהולם</option>
+                <option>דנמרק — קופנהגן</option>
+                <option>פינלנד — הלסינקי</option>
+                <option>איירלנד — דבלין</option>
+                <option>סקוטלנד — אדינבורו</option>
+                <option>אנגליה — לונדון</option>
+                <option>מלטה — ולטה</option>
+                <option>קפריסין — לימסול</option>
+                <option>אלבניה — שקודר</option>
+                <option>רומניה — בראשוב</option>
+              </optgroup>
+              <optgroup label="אמריקה">
+                <option>ארה"ב — ניו יורק</option>
+                <option>ארה"ב — לוס אנג'לס</option>
+                <option>ארה"ב — מיאמי</option>
+                <option>ארה"ב — שיקגו</option>
+                <option>ארה"ב — סן פרנסיסקו</option>
+                <option>ארה"ב — ניו אורלינס</option>
+                <option>ארה"ב — לאס וגאס</option>
+                <option>ארה"ב — הוואי</option>
+                <option>ארה"ב — פורטו ריקו</option>
+                <option>קנדה — טורונטו</option>
+                <option>קנדה — ונקובר</option>
+                <option>קנדה — מונטריאול</option>
+                <option>מקסיקו — קנקון</option>
+                <option>מקסיקו — מקסיקו סיטי</option>
+                <option>מקסיקו — אואהאקה</option>
+                <option>קובה — הוואנה</option>
+                <option>קוסטה ריקה</option>
+                <option>קולומביה — קרטחנה</option>
+                <option>קולומביה — מדיין</option>
+                <option>פרו — לימה</option>
+                <option>פרו — קוסקו</option>
+                <option>פרו — מאצ'ו פיצ'ו</option>
+                <option>ארגנטינה — בואנוס איירס</option>
+                <option>ארגנטינה — פטגוניה</option>
+                <option>ברזיל — ריו דה ז'נרו</option>
+                <option>ברזיל — סאו פאולו</option>
+                <option>צ'ילה — סנטיאגו</option>
+                <option>בוליביה — לה פאז</option>
+                <option>אקוודור — גלאפגוס</option>
+              </optgroup>
+              <optgroup label="אפריקה">
+                <option>מרוקו — מראכש</option>
+                <option>מרוקו — פז</option>
+                <option>מרוקו — שפשאוון</option>
+                <option>מצרים — קהיר</option>
+                <option>מצרים — שארם א-שייח</option>
+                <option>מצרים — הורגדה</option>
+                <option>תוניסיה — תוניס</option>
+                <option>דרום אפריקה — קייפטאון</option>
+                <option>דרום אפריקה — יוהנסבורג</option>
+                <option>קניה — נירובי / ספארי</option>
+                <option>טנזניה — זנזיבר</option>
+                <option>טנזניה — קילימנג'רו</option>
+                <option>מדגסקר</option>
+                <option>מאוריציוס</option>
+                <option>סיישל</option>
+                <option>גאנה — אקרה</option>
+                <option>אתיופיה — אדיס אבבה</option>
+              </optgroup>
+              <optgroup label="מזרח תיכון">
+                <option>דובאי — איחוד האמירויות</option>
+                <option>אבו דאבי — איחוד האמירויות</option>
+                <option>ירדן — עמאן</option>
+                <option>ירדן — פטרה</option>
+                <option>ירדן — ואדי רם</option>
+                <option>עומאן — מסקט</option>
+                <option>קטר — דוחה</option>
+                <option>ארמניה — ירוואן</option>
+                <option>גאורגיה — טביליסי</option>
+              </optgroup>
+              <optgroup label="אוקיאניה">
+                <option>אוסטרליה — סידני</option>
+                <option>אוסטרליה — מלבורן</option>
+                <option>אוסטרליה — קיירנס / השונית הגדולה</option>
+                <option>ניו זילנד — אוקלנד</option>
+                <option>ניו זילנד — קווינסטאון</option>
+                <option>פיג'י</option>
+                <option>טהיטי</option>
+              </optgroup>
+            </select>
+          </div>
+        </div>
+
+        <!-- 2. תאריכים -->
+        <div class="q-section">
+          <h3>מתי נוסעים?</h3>
+          <div class="q-field">
+            <label class="q-label">סוג תאריכים</label>
+            <div class="chip-group">
+              <button type="button" class="chip active" data-single-group="dateType" data-val="exact">תאריכים מדויקים</button>
+              <button type="button" class="chip" data-single-group="dateType" data-val="flex">גמישים</button>
+              <button type="button" class="chip" data-single-group="dateType" data-val="unknown">עדיין לא קבעתי</button>
+            </div>
+          </div>
+
+          <div id="exact-dates-panel" class="q-dates-panel">
+            <div class="q-field">
+              <label class="q-label">סוג טיסה</label>
+              <div class="chip-group">
+                <button type="button" class="chip active" data-single-group="tripType" data-val="roundtrip">הלוך-חזור</button>
+                <button type="button" class="chip" data-single-group="tripType" data-val="oneway">הלוך בלבד</button>
+              </div>
+            </div>
+            <div class="q-dates-row">
+              <div class="q-field">
+                <label class="q-label" for="depart-date">תאריך יציאה</label>
+                <input type="date" id="depart-date" class="q-input" />
+              </div>
+              <div class="q-field" id="return-field">
+                <label class="q-label" for="return-date">תאריך חזרה</label>
+                <input type="date" id="return-date" class="q-input" />
+              </div>
+            </div>
+            <div class="q-field">
+              <label class="q-label">אורך הטיול</label>
+              <input type="text" id="trip-length-display" class="q-input q-input-muted" readonly placeholder="יחושב אוטומטית לפי התאריכים" />
+            </div>
+          </div>
+
+          <div id="flex-dates-panel" class="q-dates-panel" style="display:none;">
+            <div class="q-dates-row">
+              <div class="q-field">
+                <label class="q-label" for="flex-month">חודש משוער</label>
+                <input type="month" id="flex-month" class="q-input" />
+              </div>
+              <div class="q-field">
+                <label class="q-label" for="flex-length">אורך משוער (ימים)</label>
+                <input type="number" id="flex-length" class="q-input" min="1" placeholder="למשל: 10" />
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3. עם מי + תקציב -->
+        <div class="q-section">
+          <h3>עם מי ובכמה?</h3>
+          <div class="q-two-col">
+            <div class="q-field">
+              <label class="q-label" for="travelers">עם מי נוסעים?</label>
+              <input type="text" id="travelers" class="q-input" placeholder="לדוגמה: זוג, חברים, משפחה עם 2 ילדים..." />
+            </div>
+            <div class="q-field">
+              <label class="q-label" for="budget">תקציב כולל</label>
+              <input type="text" id="budget" class="q-input" placeholder="לדוגמה: 3,500€ / 14,000₪" />
+            </div>
+          </div>
+        </div>
+
+        <!-- 4. סגנון, תחומי עניין, קצב -->
+        <div class="q-section">
+          <h3>סגנון ותחומי עניין</h3>
+          <div class="q-field">
+            <label class="q-label">סגנון טיול <span class="q-hint">ניתן לבחור כמה</span></label>
+            <div class="chip-group">
+              <button type="button" class="chip" data-multi-group="style" data-val="relaxed">רגוע</button>
+              <button type="button" class="chip" data-multi-group="style" data-val="busy">עמוס</button>
+              <button type="button" class="chip" data-multi-group="style" data-val="luxury">יוקרתי</button>
+              <button type="button" class="chip" data-multi-group="style" data-val="budget">חסכוני</button>
+              <button type="button" class="chip" data-multi-group="style" data-val="backpack">תרמילאי</button>
+              <button type="button" class="chip" data-multi-group="style" data-val="adventure">הרפתקני</button>
+              <button type="button" class="chip" data-multi-group="style" data-val="romantic">רומנטי</button>
+              <button type="button" class="chip" data-multi-group="style" data-val="family">משפחתי</button>
+            </div>
+          </div>
+          <div class="q-field">
+            <label class="q-label">תחומי עניין <span class="q-hint">ניתן לבחור כמה</span></label>
+            <div class="chip-group">
+              <button type="button" class="chip" data-multi-group="interests" data-val="nature">טבע</button>
+              <button type="button" class="chip" data-multi-group="interests" data-val="beach">חופים</button>
+              <button type="button" class="chip" data-multi-group="interests" data-val="food">אוכל</button>
+              <button type="button" class="chip" data-multi-group="interests" data-val="culture">תרבות</button>
+              <button type="button" class="chip" data-multi-group="interests" data-val="nightlife">חיי לילה</button>
+              <button type="button" class="chip" data-multi-group="interests" data-val="shopping">קניות</button>
+              <button type="button" class="chip" data-multi-group="interests" data-val="extreme">ספורט ואקסטרים</button>
+              <button type="button" class="chip" data-multi-group="interests" data-val="history">היסטוריה</button>
+              <button type="button" class="chip" data-multi-group="interests" data-val="wellness">ספא ורוגע</button>
+              <button type="button" class="chip" data-multi-group="interests" data-val="photo">צילום</button>
+            </div>
+          </div>
+          <div class="q-field">
+            <label class="q-label">קצב מועדף</label>
+            <div class="pace-grid">
+              <button type="button" class="pace-opt" data-pace="very-slow">
+                <strong>מאוד רגוע</strong>
+                <small>ימים ארוכים, פחות מקומות, הרבה נשימה</small>
+              </button>
+              <button type="button" class="pace-opt" data-pace="moderate">
+                <strong>מאוזן</strong>
+                <small>כמה אטרקציות ביום עם זמן חופשי</small>
+              </button>
+              <button type="button" class="pace-opt" data-pace="fast">
+                <strong>עמוס</strong>
+                <small>מקסימום מקומות, כל יום מלא</small>
+              </button>
+              <button type="button" class="pace-opt" data-pace="sprint">
+                <strong>ספרינטר</strong>
+                <small>יום אחד = עיר שלמה, לא עוצרים</small>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 5. לוגיסטיקה -->
+        <div class="q-section">
+          <h3>לוגיסטיקה</h3>
+          <div class="q-two-col">
+            <div class="q-field">
+              <label class="q-label">העדפות לינה <span class="q-hint">ניתן לבחור כמה</span></label>
+              <div class="ms-wrap">
+                <button type="button" class="ms-trigger" id="ms-acc-btn" data-placeholder="בחרו סוגי לינה">בחרו סוגי לינה ▾</button>
+                <div class="ms-panel" id="ms-acc-panel">
+                  <label><input type="checkbox" value="hotel" /> מלון</label>
+                  <label><input type="checkbox" value="bnb" /> אירוח מקומי / B&B</label>
+                  <label><input type="checkbox" value="hostel" /> אכסניה</label>
+                  <label><input type="checkbox" value="apartment" /> דירה / וילה</label>
+                  <label><input type="checkbox" value="camping" /> קמפינג</label>
+                  <label><input type="checkbox" value="resort" /> ריזורט</label>
+                  <label><input type="checkbox" value="glamping" /> גלמפינג</label>
+                </div>
+              </div>
+            </div>
+            <div class="q-field">
+              <label class="q-label">תחבורה מועדפת <span class="q-hint">ניתן לבחור כמה</span></label>
+              <div class="ms-wrap">
+                <button type="button" class="ms-trigger" id="ms-tr-btn" data-placeholder="בחרו אמצעי תחבורה">בחרו אמצעי תחבורה ▾</button>
+                <div class="ms-panel" id="ms-tr-panel">
+                  <label><input type="checkbox" value="flight" /> טיסות פנימיות</label>
+                  <label><input type="checkbox" value="train" /> רכבת</label>
+                  <label><input type="checkbox" value="car" /> רכב שכור</label>
+                  <label><input type="checkbox" value="bus" /> אוטובוס</label>
+                  <label><input type="checkbox" value="ferry" /> מעבורת</label>
+                  <label><input type="checkbox" value="bike" /> אופניים / קורקינט</label>
+                  <label><input type="checkbox" value="taxi" /> מונית / Uber</label>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 6. טקסט חופשי -->
+        <div class="q-section">
+          <h3>ספרו לנו עוד</h3>
+          <div class="q-field">
+            <label class="q-label" for="must-have">מה חייב להיות בטיול?</label>
+            <textarea id="must-have" class="q-textarea" rows="3" placeholder="למשל: לראות שקיעה על חוף, לאכול אוכל רחוב אמיתי, לישון בריזורט, לטפס על הר..."></textarea>
+          </div>
+          <div class="q-field">
+            <label class="q-label" for="avoid">מה להימנע ממנו?</label>
+            <textarea id="avoid" class="q-textarea" rows="3" placeholder="למשל: טיסות לילה, מקומות עמוסים מדי, הליכות ארוכות, חום כבד..."></textarea>
+          </div>
+          <div class="q-field">
+            <label class="q-label" for="free-text">ספרו במילים שלכם — הטיול המושלם שלכם</label>
+            <textarea id="free-text" class="q-textarea q-textarea--large" rows="5" placeholder="תנו לנו להבין אתכם — כתבו חופשי על מה שהכי חשוב לכם בטיול. כל פרט עוזר ל‑AI לבנות מסלול מדויק יותר..."></textarea>
+          </div>
+        </div>
+
+        <div class="q-submit">
+          <a class="button" href="dashboard.html">בנו לי מסלול מותאם אישית</a>
+        </div>
+
+      </form>
+    </section>
+
+    <footer class="site-footer">
+    <div class="site-footer__grid">
+      <div class="site-footer__brand">
+        <strong>RouteMood</strong>
+        <p>פלטפורמה ישראלית לתכנון טיולים חכם בעזרת AI — מסלול יומי, מפות, תקציב ומזג אוויר, הכול בעברית.</p>
+      </div>
+      <div class="site-footer__col">
+        <h4>ניווט</h4>
+        <a href="home.html">יעדים מומלצים</a>
+        <a href="questionnaire.html">שאלון AI</a>
+        <a href="trips.html">הטיולים שלי</a>
+        <a href="profile.html">פרופיל</a>
+      </div>
+      <div class="site-footer__col">
+        <h4>כלים</h4>
+        <a href="itinerary.html">מסלול יומי</a>
+        <a href="maps.html">מפה ומקומות</a>
+        <a href="budget.html">תקציב</a>
+        <a href="weather.html">מזג אוויר</a>
+        <a href="lists.html">רשימות</a>
+      </div>
+      <div class="site-footer__col">
+        <h4>צרו קשר</h4>
+        <a href="mailto:hello@routemood.co.il">hello@routemood.co.il</a>
+        <a href="tel:+972501234567">050-123-4567</a>
+        <span>ת.ד 42, תל אביב</span>
+        <span class="site-footer__social">
+          <a href="#">Instagram</a>
+          <a href="#">Facebook</a>
+          <a href="#">TikTok</a>
+        </span>
+      </div>
+    </div>
+    <div class="site-footer__bottom">
+      <span>&copy; 2026 RouteMood. כל הזכויות שמורות.</span>
+      <span><a href="#">תנאי שימוש</a> &middot; <a href="#">מדיניות פרטיות</a></span>
+    </div>
+  </footer>
+  </main>
+
+  <a class="chat-fab" href="#" title="עוזר AI" aria-label="עוזר AI"><span>AI</span></a>
+
+  <script>
+  (function () {
+    /* Single-select chips */
+    document.querySelectorAll('[data-single-group]').forEach(btn => {
+      btn.addEventListener('click', function () {
+        const group = this.dataset.singleGroup;
+        document.querySelectorAll(`[data-single-group="${group}"]`).forEach(b => b.classList.remove('active'));
+        this.classList.add('active');
+        if (group === 'dateType') updateDatePanel();
+        if (group === 'tripType') updateTripType();
+      });
+    });
+
+    /* Multi-select chips */
+    document.querySelectorAll('[data-multi-group]').forEach(btn => {
+      btn.addEventListener('click', function () { this.classList.toggle('active'); });
+    });
+
+    /* Pace options */
+    document.querySelectorAll('.pace-opt').forEach(opt => {
+      opt.addEventListener('click', function () {
+        document.querySelectorAll('.pace-opt').forEach(o => o.classList.remove('active'));
+        this.classList.add('active');
+      });
+    });
+
+    /* Date panel */
+    function updateDatePanel() {
+      const val = document.querySelector('[data-single-group="dateType"].active')?.dataset.val ?? 'exact';
+      document.getElementById('exact-dates-panel').style.display = val === 'exact' ? '' : 'none';
+      document.getElementById('flex-dates-panel').style.display  = val === 'flex'  ? '' : 'none';
+    }
+
+    /* Return field toggle */
+    function updateTripType() {
+      const isOneWay = document.querySelector('[data-single-group="tripType"].active')?.dataset.val === 'oneway';
+      const rf = document.getElementById('return-field');
+      rf.style.display = isOneWay ? 'none' : '';
+      if (isOneWay) document.getElementById('return-date').value = '';
+      calcLength();
+    }
+
+    /* Trip length */
+    function calcLength() {
+      const dep = document.getElementById('depart-date').value;
+      const ret = document.getElementById('return-date').value;
+      const disp = document.getElementById('trip-length-display');
+      const isOneWay = document.querySelector('[data-single-group="tripType"].active')?.dataset.val === 'oneway';
+      if (isOneWay && dep) { disp.value = 'הלוך בלבד'; return; }
+      if (dep && ret) {
+        const days = Math.round((new Date(ret) - new Date(dep)) / 86400000);
+        disp.value = days > 0 ? days + ' ימים' : '';
+      } else { disp.value = ''; }
+    }
+
+    document.getElementById('depart-date').addEventListener('change', calcLength);
+    document.getElementById('return-date').addEventListener('change', calcLength);
+
+    /* Multi-select dropdowns */
+    function initMs(btnId, panelId) {
+      const btn   = document.getElementById(btnId);
+      const panel = document.getElementById(panelId);
+      const placeholder = btn.dataset.placeholder;
+
+      btn.addEventListener('click', e => {
+        e.stopPropagation();
+        panel.classList.toggle('open');
+        btn.classList.toggle('open');
+      });
+
+      panel.addEventListener('click', e => e.stopPropagation());
+
+      panel.addEventListener('change', () => {
+        const labels = Array.from(panel.querySelectorAll('input:checked'))
+          .map(cb => cb.closest('label').textContent.trim());
+        btn.textContent = (labels.length ? labels.join('، ') : placeholder) + ' ▾';
+      });
+    }
+
+    initMs('ms-acc-btn', 'ms-acc-panel');
+    initMs('ms-tr-btn',  'ms-tr-panel');
+
+    document.addEventListener('click', () => {
+      document.querySelectorAll('.ms-panel.open').forEach(p => p.classList.remove('open'));
+      document.querySelectorAll('.ms-trigger.open').forEach(b => b.classList.remove('open'));
+    });
+
+    updateDatePanel();
+    updateTripType();
+  })();
+  </script>
+  <script src="assets/auth.js"></script>
+</body>
+</html>

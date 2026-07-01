@@ -1,0 +1,190 @@
+﻿<!DOCTYPE html>
+<html dir="rtl" lang="he">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RouteMood | לוח בקרת הטיול</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <main class="page-shell">
+    <header class="topbar">
+      <a href="index.html" class="brand">
+        <div class="brand-logo-container">
+          <img class="brand-logo" src="logo.png" alt="RouteMood logo" />
+        </div>
+      </a>
+      <nav class="nav-links">
+        <a href="questionnaire.html">שאלון AI</a>
+        <a href="trips.html">הטיולים שלי</a>
+        <a href="maps.html">מפות</a>
+        <a href="budget.html">תקציב</a>
+        <a href="weather.html">מזג אוויר</a>
+        <a href="profile.html">פרופיל</a>
+      </nav>
+      <div class="nav-auth">
+        <a href="login.html" id="nav-login">התחבר</a>
+        <a href="register.html" id="nav-register" class="btn-register">הרשם</a>
+        <a href="#" id="nav-logout" class="nav-logout-link" style="display:none">התנתק</a>
+      </div>
+    </header>
+
+    <section class="trip-header">
+      <div>
+        <h1>טיול ביפן · אביב 2026</h1>
+        <div class="trip-meta">
+          <span>טוקיו, קיוטו, אוסקה</span>
+          <span>12–20 באפריל</span>
+          <span>9 ימים</span>
+          <span>סגנון: תרבות + אוכל</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="app-shell">
+      <div class="app-main">
+        <article class="feature-card">
+          <h3>למה המסלול הזה מתאים לכם</h3>
+          <p class="assistant-copy">בחרתם סגנון תרבותי עם דגש על אוכל מקומי, קצב נינוח ותקציב בינוני. ה‑AI שילב ימים עירוניים עם הפסקות רגועות, ריכז את האטרקציות לפי קרבה גאוגרפית כדי לחסוך זמן נסיעה, והשאיר חלון גמיש לימים הגשומים. רוב הפעילויות נגישות ברגל או בתחבורה ציבורית, בהתאם להעדפה שציינתם.</p>
+        </article>
+
+        <div class="stats-grid">
+          <article class="stat-card"><strong>9</strong>ימים מתוכננים</article>
+          <article class="stat-card"><strong>2,850€</strong>תקציב משוער</article>
+          <article class="stat-card"><strong>18</strong>מקומות שמורים</article>
+        </div>
+
+        <article class="feature-card">
+          <h3>תקציר המסלול היומי</h3>
+          <div class="timeline-preview">
+            <div class="timeline-step"><span class="time">יום 1 · טוקיו</span><h4>הגעה ושכונת אסקוסה</h4><p>מנוחה קצרה, מקדש סנסו‑ג'י וארוחת ערב בשוק נקאמיסה.</p></div>
+            <div class="timeline-step"><span class="time">יום 3 · טוקיו</span><h4>שיבויה והרג'וקו</h4><p>יום עירוני תוסס—קניות, אוכל רחוב ותצפית עירונית בשקיעה.</p></div>
+            <div class="timeline-step"><span class="time">יום 5 · קיוטו</span><h4>מקדשים וגן הבמבוק</h4><p>יום רגוע יותר בטבע ובתרבות, עם חלופה מקורה למקרה של גשם.</p></div>
+          </div>
+          <p class="preview-copy" style="margin-top:16px;"><a class="hub-link" href="itinerary.html">פתחו את המסלול היומי המלא ←</a></p>
+        </article>
+
+        <div class="section-header"><div><h2>מרכז ניהול הטיול</h2><p class="page-intro">כל החלקים של הטיול במקום אחד.</p></div></div>
+        <div class="card-grid">
+          <article class="feature-card hub-card">
+            <h3>המסלול היומי שלי</h3>
+            <p>תוכנית יום‑אחר‑יום עם זמנים, מרחקים והמלצות.</p>
+            <a class="hub-link" href="itinerary.html">למסלול ←</a>
+          </article>
+          <article class="feature-card hub-card">
+            <h3>מפה ומקומות שמורים</h3>
+            <p>כל הנקודות על המפה, מסוננות לפי קטגוריה.</p>
+            <a class="hub-link" href="maps.html">למפה ←</a>
+          </article>
+          <article class="feature-card hub-card">
+            <h3>תקציב והוצאות</h3>
+            <p>חלוקה לקטגוריות ומעקב הוצאות בפועל.</p>
+            <a class="hub-link" href="budget.html">לתקציב ←</a>
+          </article>
+          <article class="feature-card hub-card">
+            <h3>רשימות וארגון</h3>
+            <p>צ'קליסט אריזה, מסמכים, הזמנות ומשימות.</p>
+            <a class="hub-link" href="lists.html">לרשימות ←</a>
+          </article>
+          <article class="feature-card hub-card">
+            <h3>מזג אוויר ו‑Plan B</h3>
+            <p>תחזית לפי ימים וחלופות מוכנות לימים גשומים.</p>
+            <a class="hub-link" href="weather.html">למזג אוויר ←</a>
+          </article>
+          <article class="feature-card hub-card">
+            <h3>שותפים לטיול</h3>
+            <p>התאמות לפי יעד, תאריכים וסגנון טיול.</p>
+            <a class="hub-link" href="partners.html">לשותפים ←</a>
+          </article>
+          <article class="feature-card hub-card">
+            <h3>המלצות מבלוגרים</h3>
+            <p>מקומות מומלצים שאפשר להוסיף ישר למסלול.</p>
+            <a class="hub-link" href="bloggers.html">לבלוגרים ←</a>
+          </article>
+          <article class="feature-card hub-card">
+            <h3>יומן הטיול</h3>
+            <p>תיעוד יומי, תמונות וסיכומי AI אוטומטיים.</p>
+            <a class="hub-link" href="journal.html">ליומן ←</a>
+          </article>
+        </div>
+      </div>
+
+      <aside class="aside-panel">
+        <article class="panel-card">
+          <h3>ניווט הטיול</h3>
+          <nav class="side-menu">
+            <a href="dashboard.html" class="active">סקירת הטיול</a>
+            <a href="itinerary.html">מסלול יומי</a>
+            <a href="maps.html">מפה ומקומות</a>
+            <a href="budget.html">תקציב</a>
+            <a href="lists.html">רשימות</a>
+            <a href="weather.html">מזג אוויר</a>
+            <a href="partners.html">שותפים</a>
+            <a href="bloggers.html">בלוגרים</a>
+            <a href="journal.html">יומן</a>
+          </nav>
+        </article>
+
+        <article class="panel-card">
+          <h3>התראות חכמות</h3>
+          <div class="alert-list">
+            <div class="alert warn"><strong>יום 3 נראה עמוס מדי</strong>שלוש אטרקציות גדולות באותו יום—כדאי לרווח.</div>
+            <div class="alert info"><strong>ביום 5 צפוי גשם</strong>הכנו חלופה מקורה (מוזיאון + שוק מקורה).</div>
+            <div class="alert"><strong>התקציב לאוכל עלול לחרוג</strong>נוצלו 62% מתקציב האוכל בחצי הראשון של הטיול.</div>
+          </div>
+        </article>
+
+        <article class="panel-card">
+          <h3>תחזית קרובה</h3>
+          <p class="preview-copy">יום 1: 19°C שמשי · יום 2: 17°C מעונן חלקית · יום 3: 15°C גשום</p>
+          <p class="preview-copy"><a class="hub-link" href="weather.html">לתחזית המלאה ←</a></p>
+        </article>
+      </aside>
+    </div>
+
+    <footer class="site-footer">
+    <div class="site-footer__grid">
+      <div class="site-footer__brand">
+        <strong>RouteMood</strong>
+        <p>פלטפורמה ישראלית לתכנון טיולים חכם בעזרת AI — מסלול יומי, מפות, תקציב ומזג אוויר, הכול בעברית.</p>
+      </div>
+      <div class="site-footer__col">
+        <h4>ניווט</h4>
+        <a href="home.html">יעדים מומלצים</a>
+        <a href="questionnaire.html">שאלון AI</a>
+        <a href="trips.html">הטיולים שלי</a>
+        <a href="profile.html">פרופיל</a>
+      </div>
+      <div class="site-footer__col">
+        <h4>כלים</h4>
+        <a href="itinerary.html">מסלול יומי</a>
+        <a href="maps.html">מפה ומקומות</a>
+        <a href="budget.html">תקציב</a>
+        <a href="weather.html">מזג אוויר</a>
+        <a href="lists.html">רשימות</a>
+      </div>
+      <div class="site-footer__col">
+        <h4>צרו קשר</h4>
+        <a href="mailto:hello@routemood.co.il">hello@routemood.co.il</a>
+        <a href="tel:+972501234567">050-123-4567</a>
+        <span>ת.ד 42, תל אביב</span>
+        <span class="site-footer__social">
+          <a href="#">Instagram</a>
+          <a href="#">Facebook</a>
+          <a href="#">TikTok</a>
+        </span>
+      </div>
+    </div>
+    <div class="site-footer__bottom">
+      <span>&copy; 2026 RouteMood. כל הזכויות שמורות.</span>
+      <span><a href="#">תנאי שימוש</a> &middot; <a href="#">מדיניות פרטיות</a></span>
+    </div>
+  </footer>
+  </main>
+  <a class="chat-fab" href="questionnaire.html" title="עוזר AI" aria-label="עוזר AI"><span>AI</span></a>
+  <script src="assets/auth.js"></script>
+</body>
+</html>

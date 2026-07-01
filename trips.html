@@ -1,0 +1,609 @@
+﻿<!DOCTYPE html>
+<html dir="rtl" lang="he">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RouteMood | הטיולים שלי</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <main class="page-shell">
+    <header class="topbar">
+      <a href="index.html" class="brand">
+        <div class="brand-logo-container">
+          <img class="brand-logo" src="logo.png" alt="RouteMood logo" />
+        </div>
+      </a>
+      <nav class="nav-links">
+        <a href="questionnaire.html">שאלון AI</a>
+        <a href="trips.html">הטיולים שלי</a>
+        <a href="maps.html">מפות</a>
+        <a href="budget.html">תקציב</a>
+        <a href="weather.html">מזג אוויר</a>
+        <a href="profile.html">פרופיל</a>
+      </nav>
+      <div class="nav-auth">
+        <a href="login.html" id="nav-login">התחבר</a>
+        <a href="register.html" id="nav-register" class="btn-register">הרשם</a>
+        <a href="#" id="nav-logout" class="nav-logout-link" style="display:none">התנתק</a>
+      </div>
+    </header>
+
+    <section class="section">
+      <div class="section-header">
+        <div>
+          <h2>הטיולים שלי</h2>
+          <p class="page-intro">כל הטיולים שלך — מתוכננים, בדרך ושהסתיימו — במקום אחד.</p>
+        </div>
+        <a class="button" href="questionnaire.html">טיול חדש</a>
+      </div>
+
+      <div class="trips-grid">
+
+        <!-- 1. יפן -->
+        <article class="trip-album" onclick="window.location.href='trip-journal.html?trip=japan'">
+          <img class="trip-album__img"
+               src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=900&q=80"
+               alt="יפן" />
+          <div class="trip-album__overlay">
+            <div class="trip-album__badges">
+              <span class="trip-album__badge badge--done">הסתיים</span>
+              <span class="trip-album__stars">★★★★★</span>
+            </div>
+            <div class="trip-album__name">יפן — אביב בין המקדשים</div>
+            <div class="trip-album__desc">טוקיו, קיוטו ואוסקה · 12 ימים של תרבות, אוכל ושקיעות על גגות</div>
+            <div class="trip-album__chips">
+              <span class="trip-album__chip">אפריל 2025</span>
+              <span class="trip-album__chip">12 ימים</span>
+              <span class="trip-album__chip">9,200₪</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 2. גרמניה -->
+        <article class="trip-album" onclick="window.location.href='trip-journal.html?trip=germany'">
+          <img class="trip-album__img"
+               src="https://images.unsplash.com/photo-1467269204594-9661b134dd2b?auto=format&fit=crop&w=900&q=80"
+               alt="גרמניה" />
+          <div class="trip-album__overlay">
+            <div class="trip-album__badges">
+              <span class="trip-album__badge badge--done">הסתיים</span>
+              <span class="trip-album__stars">★★★★☆</span>
+            </div>
+            <div class="trip-album__name">גרמניה — בווריה וטירות הפלא</div>
+            <div class="trip-album__desc">מינכן, נוישוונשטיין ואגמי האלפים · טיול זוגי רומנטי</div>
+            <div class="trip-album__chips">
+              <span class="trip-album__chip">ספטמבר 2024</span>
+              <span class="trip-album__chip">8 ימים</span>
+              <span class="trip-album__chip">7,400₪</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 3. הודו -->
+        <article class="trip-album" onclick="window.location.href='trip-journal.html?trip=india'">
+          <img class="trip-album__img"
+               src="https://images.unsplash.com/photo-1548013146-72479768bada?auto=format&fit=crop&w=900&q=80"
+               alt="הודו" />
+          <div class="trip-album__overlay">
+            <div class="trip-album__badges">
+              <span class="trip-album__badge badge--done">הסתיים</span>
+              <span class="trip-album__stars">★★★★★</span>
+            </div>
+            <div class="trip-album__name">הודו — הטריאנגל המוזהב</div>
+            <div class="trip-album__desc">דלהי, אגרה וג'ייפור · צבעים, ריחות ותאג' מהאל בזריחה</div>
+            <div class="trip-album__chips">
+              <span class="trip-album__chip">ינואר 2024</span>
+              <span class="trip-album__chip">10 ימים</span>
+              <span class="trip-album__chip">6,800₪</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 4. תאילנד -->
+        <article class="trip-album" onclick="window.location.href='trip-journal.html?trip=thailand'">
+          <img class="trip-album__img"
+               src="https://images.unsplash.com/photo-1537956965359-7573183d1f57?auto=format&fit=crop&w=900&q=80"
+               alt="תאילנד" />
+          <div class="trip-album__overlay">
+            <div class="trip-album__badges">
+              <span class="trip-album__badge badge--planned">מתוכנן</span>
+              <span class="trip-album__stars">—</span>
+            </div>
+            <div class="trip-album__name">תאילנד — איים וחופים טורקיזיים</div>
+            <div class="trip-album__desc">קוסמוי, קראבי ואיי פי-פי · שבועיים של חופים ואוכל רחוב</div>
+            <div class="trip-album__chips">
+              <span class="trip-album__chip">ינואר 2026</span>
+              <span class="trip-album__chip">14 ימים</span>
+              <span class="trip-album__chip">11,500₪</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 5. איטליה -->
+        <article class="trip-album" onclick="window.location.href='trip-journal.html?trip=italy'">
+          <img class="trip-album__img"
+               src="https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?auto=format&fit=crop&w=900&q=80"
+               alt="איטליה" />
+          <div class="trip-album__overlay">
+            <div class="trip-album__badges">
+              <span class="trip-album__badge badge--done">הסתיים</span>
+              <span class="trip-album__stars">★★★★★</span>
+            </div>
+            <div class="trip-album__name">איטליה — רומא, פירנצה וטוסקנה</div>
+            <div class="trip-album__desc">אוכל איטלקי, מוזיאונים ונסיעות ביין קאנטרי · טיול קולינרי</div>
+            <div class="trip-album__chips">
+              <span class="trip-album__chip">מאי 2023</span>
+              <span class="trip-album__chip">9 ימים</span>
+              <span class="trip-album__chip">8,900₪</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 6. איסלנד -->
+        <article class="trip-album" onclick="window.location.href='trip-journal.html?trip=iceland'">
+          <img class="trip-album__img"
+               src="https://images.unsplash.com/photo-1520769945061-0a448c463865?auto=format&fit=crop&w=900&q=80"
+               alt="איסלנד" />
+          <div class="trip-album__overlay">
+            <div class="trip-album__badges">
+              <span class="trip-album__badge badge--draft">טיוטה</span>
+              <span class="trip-album__stars">—</span>
+            </div>
+            <div class="trip-album__name">איסלנד — אורות צפוניים ומפלים</div>
+            <div class="trip-album__desc">Ring Road, ג'יזר ואורות הצפון · חוויה של פלנט אחר</div>
+            <div class="trip-album__chips">
+              <span class="trip-album__chip">פברואר 2026</span>
+              <span class="trip-album__chip">7 ימים</span>
+              <span class="trip-album__chip">14,000₪</span>
+            </div>
+          </div>
+        </article>
+
+      </div><!-- /trips-grid -->
+    </section>
+
+    <footer class="site-footer">
+    <div class="site-footer__grid">
+      <div class="site-footer__brand">
+        <strong>RouteMood</strong>
+        <p>פלטפורמה ישראלית לתכנון טיולים חכם בעזרת AI — מסלול יומי, מפות, תקציב ומזג אוויר, הכול בעברית.</p>
+      </div>
+      <div class="site-footer__col">
+        <h4>ניווט</h4>
+        <a href="home.html">יעדים מומלצים</a>
+        <a href="questionnaire.html">שאלון AI</a>
+        <a href="trips.html">הטיולים שלי</a>
+        <a href="profile.html">פרופיל</a>
+      </div>
+      <div class="site-footer__col">
+        <h4>כלים</h4>
+        <a href="itinerary.html">מסלול יומי</a>
+        <a href="maps.html">מפה ומקומות</a>
+        <a href="budget.html">תקציב</a>
+        <a href="weather.html">מזג אוויר</a>
+        <a href="lists.html">רשימות</a>
+      </div>
+      <div class="site-footer__col">
+        <h4>צרו קשר</h4>
+        <a href="mailto:hello@routemood.co.il">hello@routemood.co.il</a>
+        <a href="tel:+972501234567">050-123-4567</a>
+        <span>ת.ד 42, תל אביב</span>
+        <span class="site-footer__social">
+          <a href="#">Instagram</a>
+          <a href="#">Facebook</a>
+          <a href="#">TikTok</a>
+        </span>
+      </div>
+    </div>
+    <div class="site-footer__bottom">
+      <span>&copy; 2026 RouteMood. כל הזכויות שמורות.</span>
+      <span><a href="#">תנאי שימוש</a> &middot; <a href="#">מדיניות פרטיות</a></span>
+    </div>
+  </footer>
+  </main>
+
+  <!-- ── Trip detail modal ── -->
+  <div class="trip-modal" id="trip-modal" onclick="handleModalClick(event)">
+    <div class="trip-modal__panel" id="modal-panel">
+
+      <div class="trip-modal__header" id="modal-header">
+        <img id="modal-img" src="" alt="" />
+        <div class="trip-modal__header-overlay">
+          <div>
+            <h2 id="modal-title"></h2>
+            <p id="modal-subtitle"></p>
+          </div>
+        </div>
+        <button class="trip-modal__close" onclick="closeTrip()">✕</button>
+      </div>
+
+      <div class="trip-modal__body">
+
+        <!-- Rating -->
+        <div class="rating-row" id="modal-rating-row">
+          <span style="font-weight:700;font-size:0.92rem;color:var(--muted);">הדירוג שלי:</span>
+          <button class="star-btn" data-star="1" onclick="rate(1)">★</button>
+          <button class="star-btn" data-star="2" onclick="rate(2)">★</button>
+          <button class="star-btn" data-star="3" onclick="rate(3)">★</button>
+          <button class="star-btn" data-star="4" onclick="rate(4)">★</button>
+          <button class="star-btn" data-star="5" onclick="rate(5)">★</button>
+        </div>
+
+        <!-- Tabs -->
+        <div class="trip-modal__tabs">
+          <button class="trip-tab active" onclick="switchTab(event,'tab-details')">פרטי הטיול</button>
+          <button class="trip-tab" onclick="switchTab(event,'tab-photos')">גלריית תמונות</button>
+          <button class="trip-tab" onclick="switchTab(event,'tab-journal')">יומן מסע</button>
+          <button class="trip-tab" onclick="switchTab(event,'tab-places')">מפה ומקומות</button>
+          <button class="trip-tab" onclick="switchTab(event,'tab-route')">המסלול שהיה</button>
+        </div>
+
+        <!-- Tab: פרטי הטיול -->
+        <div class="trip-tab-content active" id="tab-details">
+          <div class="detail-stats" id="modal-stats"></div>
+          <dl id="modal-details"></dl>
+        </div>
+
+        <!-- Tab: גלריית תמונות -->
+        <div class="trip-tab-content" id="tab-photos">
+          <div class="photo-grid" id="modal-photos"></div>
+        </div>
+
+        <!-- Tab: יומן מסע -->
+        <div class="trip-tab-content" id="tab-journal">
+          <div id="modal-journal"></div>
+          <textarea class="q-textarea" rows="3" placeholder="הוסיפו זיכרון מהטיול..." style="margin-top:16px;"></textarea>
+          <button class="button-secondary" style="margin-top:10px;border-radius:12px;padding:10px 18px;border:1px solid var(--border);">שמרו רשומה</button>
+        </div>
+
+        <!-- Tab: מפה ומקומות -->
+        <div class="trip-tab-content" id="tab-places">
+          <div class="places-list" id="modal-places"></div>
+        </div>
+
+        <!-- Tab: המסלול שהיה -->
+        <div class="trip-tab-content" id="tab-route">
+          <div class="timeline-preview" id="modal-route"></div>
+        </div>
+
+      </div><!-- /body -->
+    </div><!-- /panel -->
+  </div><!-- /modal -->
+
+  <a class="chat-fab" href="questionnaire.html" title="עוזר AI" aria-label="עוזר AI"><span>AI</span></a>
+
+  <script>
+  const TRIPS = {
+    japan: {
+      title: 'יפן — אביב בין המקדשים',
+      subtitle: 'טוקיו · קיוטו · אוסקה · אפריל 2025',
+      img: 'https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=1200&q=80',
+      stars: 5,
+      stats: [
+        { val: '12', label: 'ימים' },
+        { val: '9,200₪', label: 'תקציב' },
+        { val: '3', label: 'ערים' },
+      ],
+      details: [
+        { key: 'סגנון', val: 'תרבות, אוכל' },
+        { key: 'נוסעים', val: 'לבד' },
+        { key: 'לינה', val: 'מלון + מינשוקו' },
+        { key: 'תחבורה', val: 'JR Pass, מטרו' },
+        { key: 'קצב', val: 'מאוזן' },
+        { key: 'עונה', val: 'אביב — פריחת הדובדבן' },
+      ],
+      photos: [
+        'https://images.unsplash.com/photo-1528360983277-13d401cdc186?auto=format&fit=crop&w=400&q=70',
+        'https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?auto=format&fit=crop&w=400&q=70',
+        'https://images.unsplash.com/photo-1545569341-9eb8b30979d9?auto=format&fit=crop&w=400&q=70',
+        'https://images.unsplash.com/photo-1524413840807-0c3cb6fa808d?auto=format&fit=crop&w=400&q=70',
+        'https://images.unsplash.com/photo-1490806843957-31f4c9a91c65?auto=format&fit=crop&w=400&q=70',
+      ],
+      journal: [
+        { day: 'יום 1 · טוקיו', text: 'נחתנו אחרי טיסה של 11 שעות. ישר מהשדה לשיבויה — ההומייה הייתה מהממת. אכלנו ראמן ברחוב ושוטטנו שעות.' },
+        { day: 'יום 4 · קיוטו', text: 'טיול בין מאות שערי טוריי בפושימי אינארי. הרגש שלא מתואר. הצטרפנו לטקס תה מסורתי — שלוות נפש.' },
+        { day: 'יום 9 · אוסקה', text: 'עיר האוכל של יפן לא אכזבה — טאקויאקי, אוסטרים ואוניגירי בשוק קורומוחי. יום הכי טוב.' },
+      ],
+      places: [
+        { name: 'מקדש פושימי אינארי', sub: 'קיוטו', tag: 'תרבות' },
+        { name: 'שיבויה קרוסינג', sub: 'טוקיו', tag: 'חוויה' },
+        { name: 'טישו-אין', sub: 'קיוטו', tag: 'גן יפני' },
+        { name: 'שוק קורומוחי', sub: 'אוסקה', tag: 'אוכל' },
+        { name: 'הר פוג'י — נקודת תצפית', sub: 'הקינה', tag: 'טבע' },
+      ],
+      route: [
+        { time: 'ימים 1–4', title: 'טוקיו', text: 'שיבויה, אסאקוסה, אקיהבארה ושוק טסוקיג'י.' },
+        { time: 'ימים 5–8', title: 'קיוטו', text: 'פושימי אינארי, ארשייאמה, גייישה ברובע גיון.' },
+        { time: 'ימים 9–12', title: 'אוסקה', text: 'טירת אוסקה, דוטונבורי ושוק קורומוחי.' },
+      ],
+    },
+
+    germany: {
+      title: 'גרמניה — בווריה וטירות הפלא',
+      subtitle: 'מינכן · נוישוונשטיין · ספטמבר 2024',
+      img: 'https://images.unsplash.com/photo-1467269204594-9661b134dd2b?auto=format&fit=crop&w=1200&q=80',
+      stars: 4,
+      stats: [
+        { val: '8', label: 'ימים' },
+        { val: '7,400₪', label: 'תקציב' },
+        { val: '2', label: 'ערים' },
+      ],
+      details: [
+        { key: 'סגנון', val: 'רומנטי, תרבות' },
+        { key: 'נוסעים', val: 'זוג' },
+        { key: 'לינה', val: 'מלון בוטיק' },
+        { key: 'תחבורה', val: 'רכבת + רכב שכור' },
+        { key: 'קצב', val: 'מאוזן' },
+        { key: 'עונה', val: 'סתיו — עלים זהובים' },
+      ],
+      photos: [
+        'https://images.unsplash.com/photo-1467269204594-9661b134dd2b?auto=format&fit=crop&w=400&q=70',
+        'https://images.unsplash.com/photo-1504197832061-98b37de8e8b5?auto=format&fit=crop&w=400&q=70',
+        'https://images.unsplash.com/photo-1549640237-6ba70d77e7bc?auto=format&fit=crop&w=400&q=70',
+      ],
+      journal: [
+        { day: 'יום 1 · מינכן', text: 'הגענו בצהריים ישר למרקטפלץ. בירה בוורית, ברצל ענקי ותאבון עצום — גרמניה היא מדינה של אוכל.' },
+        { day: 'יום 3 · נוישוונשטיין', text: 'הטירה מהאגדה. עמדנו על הגשר מלעיל לפנות בוקר לפני ההמון — שקט מוחלט ועמק ירוק מתחת לרגלינו.' },
+      ],
+      places: [
+        { name: 'טירת נוישוונשטיין', sub: 'פושן', tag: 'היסטוריה' },
+        { name: 'מרקטפלץ', sub: 'מינכן', tag: 'אוכל' },
+        { name: 'אגם קוניגסזה', sub: 'בווריה', tag: 'טבע' },
+        { name: 'Englischer Garten', sub: 'מינכן', tag: 'גן' },
+      ],
+      route: [
+        { time: 'ימים 1–3', title: 'מינכן', text: 'מרקטפלץ, הופגרטן, מוזיאון דויטשס.' },
+        { time: 'ימים 4–6', title: 'אזור האלפים', text: 'נוישוונשטיין, פושן ואגמי בווריה.' },
+        { time: 'ימים 7–8', title: 'חזרה למינכן', text: 'קניות, אנגלישר גארטן, טיסה הביתה.' },
+      ],
+    },
+
+    india: {
+      title: 'הודו — הטריאנגל המוזהב',
+      subtitle: 'דלהי · אגרה · ג\'ייפור · ינואר 2024',
+      img: 'https://images.unsplash.com/photo-1548013146-72479768bada?auto=format&fit=crop&w=1200&q=80',
+      stars: 5,
+      stats: [
+        { val: '10', label: 'ימים' },
+        { val: '6,800₪', label: 'תקציב' },
+        { val: '3', label: 'ערים' },
+      ],
+      details: [
+        { key: 'סגנון', val: 'תרבות, היסטוריה, אוכל' },
+        { key: 'נוסעים', val: 'חברים (3)' },
+        { key: 'לינה', val: 'מלון בוטיק + Riad' },
+        { key: 'תחבורה', val: 'רכבת Shatabdi, טוק טוק' },
+        { key: 'קצב', val: 'עמוס' },
+        { key: 'עונה', val: 'חורף — נעים' },
+      ],
+      photos: [
+        'https://images.unsplash.com/photo-1548013146-72479768bada?auto=format&fit=crop&w=400&q=70',
+        'https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=400&q=70',
+        'https://images.unsplash.com/photo-1587474260584-136574528ed5?auto=format&fit=crop&w=400&q=70',
+        'https://images.unsplash.com/photo-1603262110263-fb0112e7cc33?auto=format&fit=crop&w=400&q=70',
+      ],
+      journal: [
+        { day: 'יום 2 · אגרה', text: 'תאג' מהאל בזריחה. השקט, הצבע השמנת של השיש, צללי המינרטים — אין מילים.' },
+        { day: 'יום 5 · ג\'ייפור', text: 'העיר הוורודה חיה ובועטת — שוק הטקסטיל, קילה ענקית ותה מסאלה בשקיעה.' },
+      ],
+      places: [
+        { name: 'תאג\' מהאל', sub: 'אגרה', tag: 'עולמי' },
+        { name: 'ג\'יסלמר פורט', sub: 'ג\'יסלמר', tag: 'מצודה' },
+        { name: 'Hawa Mahal', sub: 'ג\'ייפור', tag: 'ארכיטקטורה' },
+        { name: 'שוק צ\'אנדני צ\'וק', sub: 'דלהי', tag: 'אוכל' },
+      ],
+      route: [
+        { time: 'ימים 1–3', title: 'דלהי', text: 'קוטוב מינאר, שוק צ\'אנדני, מסגד ג\'אמה.' },
+        { time: 'ימים 4–5', title: 'אגרה', text: 'תאג\' מהאל בזריחה, אגרה פורט, פתהפור סיקרי.' },
+        { time: 'ימים 6–10', title: 'ג\'ייפור', text: 'הסיטי פאלאס, ג\'ייגאר פורט, שוק הבדים.' },
+      ],
+    },
+
+    thailand: {
+      title: 'תאילנד — איים וחופים טורקיזיים',
+      subtitle: 'קוסמוי · קראבי · איי פי-פי · ינואר 2026',
+      img: 'https://images.unsplash.com/photo-1537956965359-7573183d1f57?auto=format&fit=crop&w=1200&q=80',
+      stars: 0,
+      stats: [
+        { val: '14', label: 'ימים' },
+        { val: '11,500₪', label: 'תקציב' },
+        { val: '4', label: 'יעדים' },
+      ],
+      details: [
+        { key: 'סגנון', val: 'חופים, אוכל' },
+        { key: 'נוסעים', val: 'זוג' },
+        { key: 'לינה', val: 'ריזורט + בקתות חוף' },
+        { key: 'תחבורה', val: 'מעבורת + סונגתיאו' },
+        { key: 'קצב', val: 'רגוע' },
+        { key: 'עונה', val: 'חורף — עונה יבשה' },
+      ],
+      photos: [],
+      journal: [
+        { day: 'מתוכנן', text: 'הטיול עוד לא יצא לדרך. אפשר להוסיף פה ציפיות, שאלות פתוחות וחלומות.' },
+      ],
+      places: [
+        { name: 'האד ריין', sub: 'קוסמוי', tag: 'חוף' },
+        { name: 'איי פי-פי', sub: 'ים אנדמן', tag: 'גיחה' },
+        { name: 'מפרץ מאיה', sub: 'קו פי פי לה', tag: 'שחייה' },
+        { name: 'קראבי טאון', sub: 'קראבי', tag: 'אוכל' },
+      ],
+      route: [
+        { time: 'ימים 1–4', title: 'קוסמוי', text: 'חופים, ספא, שוק לילה ובנאנה פנקייקס.' },
+        { time: 'ימים 5–9', title: 'קראבי', text: 'ר\'ן, טיולי קיאק ומנגרובים.' },
+        { time: 'ימים 10–14', title: 'איי פי-פי', text: 'ים תורכיז, צלילה ושקיעות מהטיל.' },
+      ],
+    },
+
+    italy: {
+      title: 'איטליה — רומא, פירנצה וטוסקנה',
+      subtitle: 'רומא · פירנצה · טוסקנה · מאי 2023',
+      img: 'https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?auto=format&fit=crop&w=1200&q=80',
+      stars: 5,
+      stats: [
+        { val: '9', label: 'ימים' },
+        { val: '8,900₪', label: 'תקציב' },
+        { val: '3', label: 'אזורים' },
+      ],
+      details: [
+        { key: 'סגנון', val: 'קולינרי, תרבות' },
+        { key: 'נוסעים', val: 'זוג' },
+        { key: 'לינה', val: 'מלון בוטיק + אגריטוריזמו' },
+        { key: 'תחבורה', val: 'רכבת Frecciarossa + רכב שכור' },
+        { key: 'קצב', val: 'מאוזן' },
+        { key: 'עונה', val: 'אביב — פרחים' },
+      ],
+      photos: [
+        'https://images.unsplash.com/photo-1529260830199-42c24126f198?auto=format&fit=crop&w=400&q=70',
+        'https://images.unsplash.com/photo-1515542622106-78bda8ba0e5b?auto=format&fit=crop&w=400&q=70',
+        'https://images.unsplash.com/photo-1534445867742-43195f401b6c?auto=format&fit=crop&w=400&q=70',
+        'https://images.unsplash.com/photo-1499678329028-101435549a4e?auto=format&fit=crop&w=400&q=70',
+        'https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?auto=format&fit=crop&w=400&q=70',
+        'https://images.unsplash.com/photo-1555992336-03a23c7b20ee?auto=format&fit=crop&w=400&q=70',
+      ],
+      journal: [
+        { day: 'יום 1 · רומא', text: 'הקולוסיאום — עצום. ואז פסטה קרבונרה במסעדה שנסגרת ב-14:00 כי הגבינה נגמרה. זה איטליה.' },
+        { day: 'יום 5 · טוסקנה', text: 'נסענו בין כרמים עם גג פתוח, עצרנו בכפר שלא מופיע בGoogle Maps ואכלנו פקורינו שנאפה אותו בוקר.' },
+      ],
+      places: [
+        { name: 'הקולוסיאום', sub: 'רומא', tag: 'היסטוריה' },
+        { name: 'גלריה אופיצי', sub: 'פירנצה', tag: 'אמנות' },
+        { name: 'San Gimignano', sub: 'טוסקנה', tag: 'כרם' },
+        { name: 'פיאצה נבונה', sub: 'רומא', tag: 'ג\'לאטו' },
+        { name: 'גשר וקיו', sub: 'פירנצה', tag: 'איקוני' },
+      ],
+      route: [
+        { time: 'ימים 1–4', title: 'רומא', text: 'קולוסיאום, ותיקן, פרה שפניש סטפס, טרוי פאונטן.' },
+        { time: 'ימים 5–6', title: 'פירנצה', text: 'אופיצי, קתדרלה, שוק המרכזי.' },
+        { time: 'ימים 7–9', title: 'טוסקנה', text: 'סיינה, סן ג\'ימיניאנו וכרמי Chianti.' },
+      ],
+    },
+
+    iceland: {
+      title: 'איסלנד — אורות צפוניים ומפלים',
+      subtitle: 'Ring Road · פברואר 2026 — טיוטה',
+      img: 'https://images.unsplash.com/photo-1520769945061-0a448c463865?auto=format&fit=crop&w=1200&q=80',
+      stars: 0,
+      stats: [
+        { val: '7', label: 'ימים' },
+        { val: '14,000₪', label: 'תקציב' },
+        { val: '1', label: 'מסלול מעגלי' },
+      ],
+      details: [
+        { key: 'סגנון', val: 'טבע, הרפתקנות' },
+        { key: 'נוסעים', val: 'חברים (4)' },
+        { key: 'לינה', val: 'גסט האוס + קמפינג' },
+        { key: 'תחבורה', val: '4x4 שכור' },
+        { key: 'קצב', val: 'עמוס' },
+        { key: 'עונה', val: 'חורף — אורות צפוניים' },
+      ],
+      photos: [],
+      journal: [
+        { day: 'טיוטה', text: 'עוד לא יצאנו לדרך, אבל כבר חולמים על הורה על מפלל סלאנדפוס עם צל ירוק של אורות צפוניים מעל.' },
+      ],
+      places: [
+        { name: 'גייזיר', sub: 'דרום-מערב', tag: 'גיאולוגיה' },
+        { name: 'מפלל גולפוס', sub: 'מזרח', tag: 'מפל' },
+        { name: 'ריקיאוויק', sub: 'בירה', tag: 'תרבות' },
+        { name: 'Jökulsárlón', sub: 'מזרח', tag: 'קרחון' },
+      ],
+      route: [
+        { time: 'ימים 1–2', title: 'ריקיאוויק', text: 'חאלגרימסקירקיה, רחוב לויגור, שוק לילה.' },
+        { time: 'ימים 3–5', title: 'Ring Road דרום', text: 'סלאנדפוס, סקוגאפוס, Jökulsárlón.' },
+        { time: 'ימים 6–7', title: 'Circle המים החמים', text: 'גייזיר, גולפוס, Blue Lagoon.' },
+      ],
+    },
+  };
+
+  let currentRating = {};
+
+  function openTrip(id) {
+    const t = TRIPS[id];
+    if (!t) return;
+    document.getElementById('modal-img').src = t.img;
+    document.getElementById('modal-img').alt = t.title;
+    document.getElementById('modal-title').textContent = t.title;
+    document.getElementById('modal-subtitle').textContent = t.subtitle;
+
+    // stats
+    document.getElementById('modal-stats').innerHTML = t.stats.map(s =>
+      `<div class="detail-stat"><strong>${s.val}</strong><span>${s.label}</span></div>`
+    ).join('');
+
+    // details
+    document.getElementById('modal-details').innerHTML = t.details.map(d =>
+      `<div class="detail-row"><dt>${d.key}</dt><dd>${d.val}</dd></div>`
+    ).join('');
+
+    // photos
+    const photoGrid = document.getElementById('modal-photos');
+    photoGrid.innerHTML = t.photos.map(src =>
+      `<div class="photo-cell"><img src="${src}" alt="" /></div>`
+    ).join('') + `<div class="photo-cell photo-cell--add" title="הוסיפו תמונה">+</div>`;
+
+    // journal
+    document.getElementById('modal-journal').innerHTML = t.journal.map(e =>
+      `<div class="journal-entry"><div class="journal-entry__day">${e.day}</div><p class="journal-entry__text">${e.text}</p></div>`
+    ).join('');
+
+    // places
+    document.getElementById('modal-places').innerHTML = t.places.map((p, i) =>
+      `<div class="place-row">
+        <div class="place-row__num">${i+1}</div>
+        <div class="place-row__info">
+          <div class="place-row__name">${p.name}</div>
+          <div class="place-row__sub">${p.sub}</div>
+        </div>
+        <span class="place-row__tag">${p.tag}</span>
+      </div>`
+    ).join('');
+
+    // route
+    document.getElementById('modal-route').innerHTML = t.route.map(r =>
+      `<div class="timeline-step"><span class="time">${r.time}</span><h4>${r.title}</h4><p>${r.text}</p></div>`
+    ).join('');
+
+    // rating
+    currentRating[id] = t.stars;
+    renderStars(t.stars);
+
+    // reset tabs
+    document.querySelectorAll('.trip-tab').forEach((tb,i) => tb.classList.toggle('active', i===0));
+    document.querySelectorAll('.trip-tab-content').forEach((tc,i) => tc.classList.toggle('active', i===0));
+
+    document.getElementById('trip-modal').classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeTrip() {
+    document.getElementById('trip-modal').classList.remove('open');
+    document.body.style.overflow = '';
+  }
+
+  function handleModalClick(e) {
+    if (e.target === document.getElementById('trip-modal')) closeTrip();
+  }
+
+  function switchTab(e, id) {
+    document.querySelectorAll('.trip-tab').forEach(tb => tb.classList.remove('active'));
+    document.querySelectorAll('.trip-tab-content').forEach(tc => tc.classList.remove('active'));
+    e.currentTarget.classList.add('active');
+    document.getElementById(id).classList.add('active');
+  }
+
+  function rate(n) {
+    renderStars(n);
+  }
+
+  function renderStars(n) {
+    document.querySelectorAll('.star-btn').forEach((btn, i) => {
+      btn.classList.toggle('lit', i < n);
+    });
+  }
+  </script>
+  <script src="assets/auth.js"></script>
+</body>
+</html>

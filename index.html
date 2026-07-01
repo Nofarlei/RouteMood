@@ -1,0 +1,226 @@
+﻿<!DOCTYPE html>
+<html dir="rtl" lang="he">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RouteMood | מתכנן טיולים חכם</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <main class="page-content">
+    <header class="topbar">
+      <a href="index.html" class="brand">
+        <div class="brand-logo-container">
+          <img class="brand-logo" src="logo.png" alt="RouteMood logo" />
+        </div>
+      </a>
+      <nav class="nav-links">
+        <a href="questionnaire.html">שאלון AI</a>
+        <a href="trips.html">הטיולים שלי</a>
+        <a href="maps.html">מפות</a>
+        <a href="budget.html">תקציב</a>
+        <a href="weather.html">מזג אוויר</a>
+        <a href="profile.html">פרופיל</a>
+      </nav>
+      <div class="nav-auth">
+        <a href="login.html" id="nav-login">התחבר</a>
+        <a href="register.html" id="nav-register" class="btn-register">הרשם</a>
+        <a href="#" id="nav-logout" class="nav-logout-link" style="display:none">התנתק</a>
+      </div>
+    </header>
+
+    <section class="intro-hero">
+      <img src="logo.png" alt="RouteMood" class="hero-logo" />
+      <h1>הטיול הבא שלך, מתוכנן חכם יותר</h1>
+      <p>RouteMood היא פלטפורמה ישראלית לתכנון טיולים בעזרת AI. מהרגע שבו עולה הרעיון ועד היום האחרון של הטיול—אנחנו בונים יחד איתכם מסלול יומי מותאם אישית, מפות חכמות, תחזית מזג אוויר, ניהול תקציב והמלצות, הכול בעברית ובמקום אחד.</p>
+      <p>מי אנחנו? צוות של אנשים שאוהבים לטייל ומאמינים שתכנון לא צריך להיות מסובך. שילבנו AI עם ניסיון אמיתי מהשטח, כדי שתוכלו פחות להתעסק בלוגיסטיקה—ויותר ליהנות מהדרך.</p>
+      <div class="hero-actions">
+        <a class="button" href="questionnaire.html">התחילו לתכנן טיול</a>
+        <a class="button-secondary" href="home.html">גלו יעדים מומלצים</a>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-header">
+        <div>
+          <h2>איך זה עובד</h2>
+          <p class="page-intro">ארבעה צעדים פשוטים מהרעיון ועד לתוכנית יומית מוכנה.</p>
+        </div>
+      </div>
+      <div class="step-list">
+        <article class="step-item">
+          <h4>1. עונים על כמה שאלות</h4>
+          <p>מספרים לנו על הסגנון, התקציב והחלומות שלכם בשאלון קצר.</p>
+        </article>
+        <article class="step-item">
+          <h4>2. ה‑AI בונה מסלול</h4>
+          <p>מנוע ה‑AI מנתח את ההעדפות ובונה מסלול יומי מותאם אישית.</p>
+        </article>
+        <article class="step-item">
+          <h4>3. שומרים ומנהלים תקציב</h4>
+          <p>שומרים מקומות, עורכים ימים ומנהלים את התקציב במקום אחד.</p>
+        </article>
+        <article class="step-item">
+          <h4>4. יוצאים לטיול</h4>
+          <p>יוצאים עם תוכנית יומית, מפה, תחזית מזג אוויר ועוזר AI בכיס.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-header">
+        <div>
+          <h2>הצצה למה שמחכה לכם</h2>
+          <p class="page-intro">מסלול יומי, מפה, תקציב, מזג אוויר ובוט AI—הכול מסונכרן.</p>
+        </div>
+      </div>
+      <div class="preview-grid">
+        <article class="preview-card">
+          <span class="preview-tag">מסלול יומי</span>
+          <h3>תוכנית יום‑אחר‑יום</h3>
+          <hr class="preview-hr" />
+          <ul>
+            <li>08:30 · סיור בוקר בעיר העתיקה</li>
+            <li>13:00 · ארוחת צהריים בשוק מקומי</li>
+            <li>17:00 · שקיעה בנקודת תצפית</li>
+          </ul>
+        </article>
+        <article class="preview-card">
+          <span class="preview-tag">מפה ותקציב</span>
+          <h3>מקומות שמורים ועלויות</h3>
+          <hr class="preview-hr" />
+          <ul>
+            <li>נקודות עניין על המפה</li>
+            <li>תקציב מחולק לקטגוריות</li>
+            <li>מעקב הוצאות לפי יום</li>
+          </ul>
+        </article>
+        <article class="preview-card">
+          <span class="preview-tag">מזג אוויר ו‑AI</span>
+          <h3>התאמות חכמות בזמן אמת</h3>
+          <hr class="preview-hr" />
+          <ul>
+            <li>תחזית לפי ימים + Plan B</li>
+            <li>התראות: "יום 3 עמוס מדי"</li>
+            <li>בוט AI לשאלות מכל מקום</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="features-section">
+      <div class="card-grid">
+        <article class="feature-card">
+          <h3>תכנון מותאם אישית</h3>
+          <p>AI מנתח העדפות, תקציב וזמן ומציע מסלול מדויק עבורכם.</p>
+        </article>
+        <article class="feature-card">
+          <h3>מפות אינטראקטיביות</h3>
+          <p>תצוגת מפות עם נקודות עניין, מרחקים וכיוון נסיעה בזמן אמת.</p>
+        </article>
+        <article class="feature-card">
+          <h3>התאמה לפי מזג אויר</h3>
+          <p>המלצות ודגשים מבוססי תחזית לשיפור חוויית הטיול.</p>
+        </article>
+        <article class="feature-card">
+          <h3>ניהול תקציב חכם</h3>
+          <p>חלוקה חכמה של עלויות והמלצות חיסכון מותאמות ליעד.</p>
+        </article>
+        <article class="feature-card">
+          <h3>שיתוף וסנכרון</h3>
+          <p>שתפו מסלולים עם חברים וסנכרנו בין מכשירים ויומנים.</p>
+        </article>
+        <article class="feature-card">
+          <h3>המלצות בתחומי עניין</h3>
+          <p>מסלולים לפי אוכל, טבע, תרבות, משפחות ועוד.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="testimonials-section">
+      <div class="section-header">
+        <h2>מה המשתמשים שלנו אומרים</h2>
+      </div>
+      <div class="testimonials-grid">
+        <article class="test-card">
+          <div class="test-quote">"הפלטפורמה שינתה את דרך התכנון שלי — המלצות מדויקות וחסכוניות בזמן."</div>
+          <div class="test-stars">★★★★★</div>
+          <div class="test-footer">
+            <img class="test-avatar" src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=80&q=60" alt="שרון כהן" />
+            <div>
+              <div class="test-name">שרון כהן</div>
+              <div class="test-role">משתמשת • אוהבת לטייל</div>
+            </div>
+          </div>
+        </article>
+        <article class="test-card">
+          <div class="test-quote">"בניית המסלול הייתה קלה ומהירה — AI שיפר את חוויית הבחירה שלנו."</div>
+          <div class="test-stars">★★★★★</div>
+          <div class="test-footer">
+            <img class="test-avatar" src="https://images.unsplash.com/photo-1531123414780-f0b5f2a6e1f0?auto=format&fit=crop&w=80&q=60" alt="דוד לוי" />
+            <div>
+              <div class="test-name">דוד לוי</div>
+              <div class="test-role">מטייל מנוסה</div>
+            </div>
+          </div>
+        </article>
+        <article class="test-card">
+          <div class="test-quote">"ממשק נעים, המלצות מותאמות ותחזית מזג אוויר שקולה — תמיד יודע מה לצפות."</div>
+          <div class="test-stars">★★★★★</div>
+          <div class="test-footer">
+            <img class="test-avatar" src="https://images.unsplash.com/photo-1547425260-76bcadfb4f2c?auto=format&fit=crop&w=80&q=60" alt="מיכל אברהם" />
+            <div>
+              <div class="test-name">מיכל אברהם</div>
+              <div class="test-role">סטודנטית, חובבת טבע</div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+  </main>
+  <footer class="site-footer">
+    <div class="site-footer__grid">
+      <div class="site-footer__brand">
+        <strong>RouteMood</strong>
+        <p>פלטפורמה ישראלית לתכנון טיולים חכם בעזרת AI — מסלול יומי, מפות, תקציב ומזג אוויר, הכול בעברית.</p>
+      </div>
+      <div class="site-footer__col">
+        <h4>ניווט</h4>
+        <a href="home.html">יעדים מומלצים</a>
+        <a href="questionnaire.html">שאלון AI</a>
+        <a href="dashboard.html">הטיול שלי</a>
+        <a href="profile.html">פרופיל</a>
+      </div>
+      <div class="site-footer__col">
+        <h4>כלים</h4>
+        <a href="itinerary.html">מסלול יומי</a>
+        <a href="maps.html">מפה ומקומות</a>
+        <a href="budget.html">תקציב</a>
+        <a href="weather.html">מזג אוויר</a>
+        <a href="lists.html">רשימות</a>
+      </div>
+      <div class="site-footer__col">
+        <h4>צרו קשר</h4>
+        <a href="mailto:hello@routemood.co.il">hello@routemood.co.il</a>
+        <a href="tel:+972501234567">050-123-4567</a>
+        <span>ת.ד 42, תל אביב</span>
+        <span class="site-footer__social">
+          <a href="#" aria-label="אינסטגרם">Instagram</a>
+          <a href="#" aria-label="פייסבוק">Facebook</a>
+          <a href="#" aria-label="טיקטוק">TikTok</a>
+        </span>
+      </div>
+    </div>
+    <div class="site-footer__bottom">
+      <span>© 2026 RouteMood. כל הזכויות שמורות.</span>
+      <span><a href="#">תנאי שימוש</a> · <a href="#">מדיניות פרטיות</a></span>
+    </div>
+  </footer>
+  <a class="chat-fab" href="questionnaire.html" title="עוזר AI" aria-label="עוזר AI"><span>AI</span></a>
+  <script src="assets/auth.js"></script>
+</body>
+</html>
